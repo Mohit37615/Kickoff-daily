@@ -1,48 +1,154 @@
 {
-  "updated": "2026-12-02 05:07 UTC",
+  "updated": "2026-12-03 05:47 UTC",
   "latest": [
     {
-      "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
-      "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73b2/live/5b2dbfc0-ede3-11f1-8049-f549515279cb.jpg",
-      "source": "BBC Sport",
-      "time": 1796170052.0
-    },
-    {
-      "title": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "link": "https://www.skysports.com/football/news/11095/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "source": "Sky Sports",
-      "time": 1796166000.0
-    },
-    {
-      "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
-      "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1d/live/8a18dc80-edd8-11f1-99b6-a35a62fa4264.png",
-      "source": "BBC Sport",
-      "time": 1796165498.0
-    },
-    {
-      "title": "Bullish Wilkinson says Wales can still reach World Cup",
-      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final firs...",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa68/live/ffd7c520-edcf-11f1-a750-ab88967d5025.jpg",
-      "source": "BBC Sport",
-      "time": 1796164545.0
-    },
-    {
-      "title": "Premier League news: Arteta insists Arsenal are ‘owed a lot’ over referee decisions",
-      "summary": "Manager points to several calls that have gone against Arsenal, while Xabi Alonso is wary of relegation scrap Continue reading...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
+      "title": "Gil and Harrison send Revs over Union as LAFC and Son’s season ends in St Louis: MLS roundup",
+      "summary": "New England advance to face Columbus CrewSt Louis City will play at FC Dallas in Western semi-finalSan Jose Earthquakes advance with win over HoustonCarles Gil ...",
+      "link": "https://www.theguardian.com/football/2026/dec/02/mls-playoffs-roundup-revolution-philadelphia-union-lafc-st-louis-earthquakes-dynamo",
       "image": "",
       "source": "The Guardian",
-      "time": 1796164202.0
+      "time": 1796276067.0
     },
     {
-      "title": "Highlights: Scotland 0-2 Sweden",
+      "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+      "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87c6/live/7d2ec2a0-eeaf-11f1-9f44-c7b69f08ca82.jpg",
+      "source": "BBC Sport",
+      "time": 1796258217.0
+    },
+    {
+      "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
+      "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams call Erling Haaland \"devastating\" as he reaches 100 home goals for Manchester City.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f77b/live/2fc41ad0-eead-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Sport",
+      "time": 1796257595.0
+    },
+    {
+      "title": "Real Madrid thrash Real Sociedad to keep pressure on Barcelona",
+      "summary": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20bf/live/a27a99e0-eeae-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC Sport",
+      "time": 1796256882.0
+    },
+    {
+      "title": "Yamal stars as Barcelona beat Atletico to stay six points clear",
+      "summary": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cm04wvw7qxg3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd4/live/8c00bc00-eeac-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC Sport",
+      "time": 1796256440.0
+    },
+    {
+      "title": "Football Daily",
+      "summary": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
+      "source": "BBC Sport",
+      "time": 1796256300.0
+    },
+    {
+      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+      "summary": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4168/live/f047dfa0-eea6-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC Sport",
+      "time": 1796255959.0
+    },
+    {
+      "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+      "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ac/live/4c6396e0-ee9c-11f1-84ef-d165e8353ef2.jpg",
+      "source": "BBC Sport",
+      "time": 1796255916.0
+    },
+    {
+      "title": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
+      "summary": "Barcelona 2-1 Atlético, Real Sociedad 0-4 Real MadridDortmund and Leverkusen crash out of German CupLamine Yamal led Barcelona to a 2-1 win over Atlético Madrid...",
+      "link": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
+      "image": "",
+      "source": "The Guardian",
+      "time": 1796255810.0
+    },
+    {
+      "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
+      "summary": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier Lea...",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b5/live/ad39e370-eea6-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC Sport",
+      "time": 1796254705.0
+    },
+    {
+      "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
+      "summary": "Xabi Alonso reacts to Chelsea's dramatic late win against Crystal Palace at Stamford Bridge in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3243/live/ad245940-ee9e-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Sport",
+      "time": 1796253719.0
+    },
+    {
+      "title": "Arsenal latest: Arteta 'p***** off' at late Brentford equaliser",
+      "summary": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
+      "source": "Sky Sports",
+      "time": 1796253600.0
+    },
+    {
+      "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+      "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Ph...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4727/live/50b32f00-eea9-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Sport",
+      "time": 1796253226.0
+    },
+    {
+      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+      "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal ...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0769/live/be861350-ee9d-11f1-84ef-d165e8353ef2.jpg",
+      "source": "BBC Sport",
+      "time": 1796252743.0
+    },
+    {
+      "title": "Could late win over Palace be turning point for Chelsea and Alonso?",
+      "summary": "Usually so reserved on the touchline, not even Xabi Alonso could keep his cool when Estevao scored Chelsea's winner to complete a stunning stoppage-time turnaro...",
+      "link": "https://www.skysports.com/football/news/11095/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-estevao_7422954.jpg?20261202225443",
+      "source": "Sky Sports",
+      "time": 1796252640.0
+    },
+    {
+      "title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
+      "summary": "Jamie Carragher says Mauricio Pochettino \"doesn't know the squad\" after his team selection came under fire during Manchester United's 2-1 defeat at Newcastle, e...",
+      "link": "https://www.skysports.com/football/news/11095/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-pochettino-manchester-united_7422990.jpg?20261202233252",
+      "source": "Sky Sports",
+      "time": 1796251800.0
+    }
+  ],
+  "international": [
+    {
+      "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
+      "summary": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situ...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6145/live/a576f0f0-ee61-11f1-b48a-a788ca38e8ae.jpg",
+      "source": "BBC Sport",
+      "time": 1796226886.0
+    },
+    {
+      "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
+      "summary": "A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the USA well-organized, composed Jamaica side scored their first-...",
+      "link": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
+      "image": "",
+      "source": "The Guardian",
+      "time": 1796184786.0
+    },
+    {
+      "title": "Scotland beaten by Sweden in World Cup play-off first leg",
       "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
       "link": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47c8/live/5cac2ac0-edd5-11f1-99a1-253766e7ad8b.jpg",
@@ -50,22 +156,6 @@
       "time": 1796163706.0
     },
     {
-      "title": "Coventry move six points clear of drop zone with win over Ipswich",
-      "summary": "Coventry moved six points clear of the Premier League relegation zone as Brandon Thomas-Asante's double gave them a 2-0 win over fellow newly promoted side Ipsw...",
-      "link": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-coventry-ipswich_7421855.jpg?20261201224818",
-      "source": "Sky Sports",
-      "time": 1796162400.0
-    },
-    {
-      "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
-      "summary": "Wales were beaten 2-1 by Norway in the first leg of their Women's World Cup qualifying round two play-off first leg at the Cardiff City Stadium.",
-      "link": "https://www.skysports.com/football/news/11095/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-norway-womens-world-cup_7421994.jpg?20261201234119",
-      "source": "Sky Sports",
-      "time": 1796162400.0
-    },
-    {
       "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
       "summary": "Scotland 0-2 Sweden (Olsson 42, Vinberg 81)Hosts not guaranteed place even if they win second legMelissa Andreatta passionately insisted it is “only half-time” ...",
       "link": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
@@ -88,112 +178,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49c3/live/d5f2b8e0-eddf-11f1-9e92-19e263d659ed.jpg",
       "source": "BBC Sport",
       "time": 1796161097.0
-    },
-    {
-      "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
-      "summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
-      "link": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab7a/live/e01f52a0-edc7-11f1-b7a3-452f692948d0.jpg",
-      "source": "BBC Sport",
-      "time": 1796160255.0
-    },
-    {
-      "title": "Football Daily",
-      "summary": "Reaction to Jason Wilcox's sacking from Manchester United.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqxdrv.jpg",
-      "source": "BBC Sport",
-      "time": 1796155860.0
-    },
-    {
-      "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson",
-      "summary": "Director of football was reduced to a well-paid minion by minority owner and his removal will not solve club’s illsTwenty-four hours before Jason Wilcox departe...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796154953.0
-    },
-    {
-      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-      "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg",
-      "source": "BBC Sport",
-      "time": 1796153645.0
-    },
-    {
-      "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
-      "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83)Stanway brace all but ensures place at Brazil 2027England are 90 minutes away from securing their pla...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796152195.0
-    }
-  ],
-  "international": [
-    {
-      "title": "Bullish Wilkinson says Wales can still reach World Cup",
-      "summary": "Rhian Wilkinson insists Wales remain right in the hunt for a place at next year's Women's World Cup despite a home defeat by Norway in their play-off final firs...",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckge3x994533o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa68/live/ffd7c520-edcf-11f1-a750-ab88967d5025.jpg",
-      "source": "BBC Sport",
-      "time": 1796164545.0
-    },
-    {
-      "title": "Ireland win but Wales and Scotland beaten in World Cup qualifying play-offs",
-      "summary": "Wales were beaten 2-1 by Norway in the first leg of their Women's World Cup qualifying round two play-off first leg at the Cardiff City Stadium.",
-      "link": "https://www.skysports.com/football/news/11095/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-norway-womens-world-cup_7421994.jpg?20261201234119",
-      "source": "Sky Sports",
-      "time": 1796162400.0
-    },
-    {
-      "title": "Scotland face struggle to qualify for Women’s World Cup after Vinberg lifts Sweden",
-      "summary": "Scotland 0-2 Sweden (Olsson 42, Vinberg 81)Hosts not guaranteed place even if they win second legMelissa Andreatta passionately insisted it is “only half-time” ...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/scotland-sweden-womens-world-cup-playoff-first-leg-match-report",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796161884.0
-    },
-    {
-      "title": "Norway comeback sinks Wales in World Cup play-off",
-      "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c37/live/2b6d8640-edce-11f1-99b6-a35a62fa4264.jpg",
-      "source": "BBC Sport",
-      "time": 1796161187.0
-    },
-    {
-      "title": "Have England made most of lengthy World Cup qualification?",
-      "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49c3/live/d5f2b8e0-eddf-11f1-9e92-19e263d659ed.jpg",
-      "source": "BBC Sport",
-      "time": 1796161097.0
-    },
-    {
-      "title": "England close on Women’s World Cup after Stanway double in Ukraine playoff",
-      "summary": "Ukraine 0-4 England (Olkhova 45og, Russo 63, Stanway 80 83)Stanway brace all but ensures place at Brazil 2027England are 90 minutes away from securing their pla...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/ukraine-england-womens-world-cup-playoff-first-leg-match-report",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796152195.0
-    },
-    {
-      "title": "England take control of World Cup destiny with dominant Ukraine win",
-      "summary": "England took control of their Women's World Cup qualifying campaign by beating Ukraine 4-0 in the first leg of their second-round play-off tie.",
-      "link": "https://www.skysports.com/football/ukraine-women-vs-england-women/report/578866",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-georgia-stanway-england_7421688.jpg?20261201185320",
-      "source": "Sky Sports",
-      "time": 1796151600.0
-    },
-    {
-      "title": "Kenya part company with McCarthy seven months before Afcon",
-      "summary": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-ho...",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cb4/live/bbe154a0-ed96-11f1-ab94-57f965707d21.jpg",
-      "source": "BBC Sport",
-      "time": 1796140865.0
     },
     {
       "title": "Renée Slegers departs Arsenal plus the World Cup playoffs – Women’s Football Weekly",
@@ -210,14 +194,6 @@
       "image": "",
       "source": "The Guardian",
       "time": 1796124458.0
-    },
-    {
-      "title": "USWNT World Cup squad projection: who will Emma Hayes take to Brazil?",
-      "summary": "Now that the US have officially qualified for the World Cup, we take a first look at who could be on the squadThe United States’ place in next summer’s Women’s ...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/uswnt-womens-world-cup-squad-projection-roster",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796119220.0
     },
     {
       "title": "Timothy Weah: ‘I don’t want to beg to be back in the national team’",
@@ -246,132 +222,132 @@
   ],
   "club": [
     {
-      "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
-      "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73b2/live/5b2dbfc0-ede3-11f1-8049-f549515279cb.jpg",
-      "source": "BBC Sport",
-      "time": 1796170052.0
-    },
-    {
-      "title": "Papers: Garnacho offered Aston Villa exit by LaLiga club",
-      "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
-      "link": "https://www.skysports.com/football/news/11095/13618823/aston-villa-transfer-news-alejandro-garnacho-offered-way-out-of-villa-park-by-spanish-side-getafe-paper-talk",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "source": "Sky Sports",
-      "time": 1796166000.0
-    },
-    {
-      "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
-      "summary": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1d/live/8a18dc80-edd8-11f1-99b6-a35a62fa4264.png",
-      "source": "BBC Sport",
-      "time": 1796165498.0
-    },
-    {
-      "title": "Premier League news: Arteta insists Arsenal are ‘owed a lot’ over referee decisions",
-      "summary": "Manager points to several calls that have gone against Arsenal, while Xabi Alonso is wary of relegation scrap Continue reading...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/premier-league-news-mikel-arteta-arsenal-referees-liverpool-chelsea-everton",
+      "title": "Gil and Harrison send Revs over Union as LAFC and Son’s season ends in St Louis: MLS roundup",
+      "summary": "New England advance to face Columbus CrewSt Louis City will play at FC Dallas in Western semi-finalSan Jose Earthquakes advance with win over HoustonCarles Gil ...",
+      "link": "https://www.theguardian.com/football/2026/dec/02/mls-playoffs-roundup-revolution-philadelphia-union-lafc-st-louis-earthquakes-dynamo",
       "image": "",
       "source": "The Guardian",
-      "time": 1796164202.0
+      "time": 1796276067.0
     },
     {
-      "title": "Highlights: Scotland 0-2 Sweden",
-      "summary": "Scotland face an uphill task in their Women's World Cup play-off after losing the first leg at home to Sweden.",
-      "link": "https://www.bbc.co.uk/sport/videos/c3wy0pqzv992o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47c8/live/5cac2ac0-edd5-11f1-99a1-253766e7ad8b.jpg",
+      "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+      "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87c6/live/7d2ec2a0-eeaf-11f1-9f44-c7b69f08ca82.jpg",
       "source": "BBC Sport",
-      "time": 1796163706.0
+      "time": 1796258217.0
     },
     {
-      "title": "Coventry move six points clear of drop zone with win over Ipswich",
-      "summary": "Coventry moved six points clear of the Premier League relegation zone as Brandon Thomas-Asante's double gave them a 2-0 win over fellow newly promoted side Ipsw...",
-      "link": "https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-coventry-ipswich_7421855.jpg?20261201224818",
-      "source": "Sky Sports",
-      "time": 1796162400.0
-    },
-    {
-      "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
-      "summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
-      "link": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab7a/live/e01f52a0-edc7-11f1-b7a3-452f692948d0.jpg",
+      "title": "Murphy praises 'phenomenal' Haaland after he reaches 100 home goals for City",
+      "summary": "Match of the Day's Kelly Cates, Danny Murphy and Ashley Williams call Erling Haaland \"devastating\" as he reaches 100 home goals for Manchester City.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cvj6l9le4k06o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f77b/live/2fc41ad0-eead-11f1-99a1-253766e7ad8b.jpg",
       "source": "BBC Sport",
-      "time": 1796160255.0
+      "time": 1796257595.0
+    },
+    {
+      "title": "Real Madrid thrash Real Sociedad to keep pressure on Barcelona",
+      "summary": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3n3j7ee2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20bf/live/a27a99e0-eeae-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC Sport",
+      "time": 1796256882.0
+    },
+    {
+      "title": "Yamal stars as Barcelona beat Atletico to stay six points clear",
+      "summary": "Lamine Yamal scores one and wins a penalty to help Barcelona beat Atletico Madrid 2-1 in La Liga, keeping them six points clear at the top of the table.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cm04wvw7qxg3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccd4/live/8c00bc00-eeac-11f1-99b6-a35a62fa4264.jpg",
+      "source": "BBC Sport",
+      "time": 1796256440.0
     },
     {
       "title": "Football Daily",
-      "summary": "Reaction to Jason Wilcox's sacking from Manchester United.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pqxdqh?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pqxdrv.jpg",
+      "summary": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
       "source": "BBC Sport",
-      "time": 1796155860.0
+      "time": 1796256300.0
     },
     {
-      "title": "Wilcox the latest fall guy under Ratcliffe as exit exposes cracks at Manchester United  | Jamie Jackson",
-      "summary": "Director of football was reduced to a well-paid minion by minority owner and his removal will not solve club’s illsTwenty-four hours before Jason Wilcox departe...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/wilcox-the-latest-fall-guy-under-ratcliffe-as-exit-exposes-cracks-at-manchester-united",
+      "title": "Did Szoboszlai keep the ball in play for Liverpool's opening goal?",
+      "summary": "Danny Murphy talking on if Dominik Szoboszlai keep the ball in play just before Liverpool opened the scoring against Sunderland on Match of the Day.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ckgj3n93wx11o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4168/live/f047dfa0-eea6-11f1-a094-5fdc692f3e33.jpg",
+      "source": "BBC Sport",
+      "time": 1796255959.0
+    },
+    {
+      "title": "Barcola finally 'arrives' for Liverpool - but Sunderland fury at opener",
+      "summary": "Bradley Barcola is Liverpool's hero with last-gasp winner against Sunderland - but are the Black Cats right to be upset with the Reds' opening goal?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm36gzl6g5p1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ac/live/4c6396e0-ee9c-11f1-84ef-d165e8353ef2.jpg",
+      "source": "BBC Sport",
+      "time": 1796255916.0
+    },
+    {
+      "title": "European football: Lamine Yamal leads Barcelona to crucial win over Atlético",
+      "summary": "Barcelona 2-1 Atlético, Real Sociedad 0-4 Real MadridDortmund and Leverkusen crash out of German CupLamine Yamal led Barcelona to a 2-1 win over Atlético Madrid...",
+      "link": "https://www.theguardian.com/football/2026/dec/02/european-football-real-madrid-sociedad-barcelona-atletico-la-liga",
       "image": "",
       "source": "The Guardian",
-      "time": 1796154953.0
+      "time": 1796255810.0
     },
     {
-      "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-      "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg",
+      "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
+      "summary": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier Lea...",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b5/live/ad39e370-eea6-11f1-99b6-a35a62fa4264.jpg",
       "source": "BBC Sport",
-      "time": 1796153645.0
+      "time": 1796254705.0
     },
     {
-      "title": "Former Man Utd coach Binnion named Blackpool boss",
-      "summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb9/live/12900830-ed03-11f1-99b6-a35a62fa4264.jpg",
+      "title": "'It's what we needed' - Alonso praises Chelsea spirit after victory",
+      "summary": "Xabi Alonso reacts to Chelsea's dramatic late win against Crystal Palace at Stamford Bridge in the Premier League.",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq0k6dgjzr1go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3243/live/ad245940-ee9e-11f1-99a1-253766e7ad8b.jpg",
       "source": "BBC Sport",
-      "time": 1796148538.0
+      "time": 1796253719.0
     },
     {
-      "title": "'Bellingham would never lie' - Mourinho defends red card",
-      "summary": "Jose Mourinho says Jude Bellingham \"would never lie\" to him as Real Madrid hope to have his red card against Alaves overturned.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw7v2men5pnyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d45/live/840052c0-eda0-11f1-b42b-bf3e2a1d8570.jpg",
-      "source": "BBC Sport",
-      "time": 1796145710.0
-    },
-    {
-      "title": "Chelsea fans 'entitled' to boo Fofana, says boss Alonso",
-      "summary": "Chelsea manager Xabi Alonso says their fans are \"entitled to those reactions\" after booing Wesley Fofana during Friday's loss at Nottingham Forest.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6gm3ny71ydxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc83/live/ae099bf0-eda8-11f1-8bcf-db2bf2d90500.jpg",
-      "source": "BBC Sport",
-      "time": 1796145550.0
-    },
-    {
-      "title": "Konsa relishing Saliba competition as Arteta faces 'headache'",
-      "summary": "Ezri Konsa has welcomed the healthy competition William Saliba will bring as he returns from injury - and says Mikel Arteta has a \"headache\" in terms of Arsenal...",
-      "link": "https://www.skysports.com/football/news/11095/13618826/ezri-konsa-arsenal-defender-discusses-competition-with-the-returning-william-saliba-and-importance-of-mikel-arteta",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-konsa-saliba_7421625.jpg?20261201173155",
+      "title": "Arsenal latest: Arteta 'p***** off' at late Brentford equaliser",
+      "summary": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg?20260820164959",
       "source": "Sky Sports",
-      "time": 1796145060.0
+      "time": 1796253600.0
     },
     {
-      "title": "Clubs could receive vital windfalls for developing Champions League stars",
-      "summary": "Early proposals made for compensation scheme at EFCWell over 1,000 lower-league clubs could benefitThe clubs which develop men’s Champions League stars could re...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/clubs-could-receive-vital-windfalls-for-developing-champions-league-stars",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796143494.0
-    },
-    {
-      "title": "Man Utd director of football Wilcox leaves club",
-      "summary": "Manchester United director of football Jason Wilcox leaves the club after two and a half years with the Premier League strugglers.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c920xkmdz55no?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0a5/live/49974310-ed81-11f1-b51d-fbf7c298adc7.jpg",
+      "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+      "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Ph...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4727/live/50b32f00-eea9-11f1-99a1-253766e7ad8b.jpg",
       "source": "BBC Sport",
-      "time": 1796142767.0
+      "time": 1796253226.0
+    },
+    {
+      "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
+      "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal ...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0769/live/be861350-ee9d-11f1-84ef-d165e8353ef2.jpg",
+      "source": "BBC Sport",
+      "time": 1796252743.0
+    },
+    {
+      "title": "Could late win over Palace be turning point for Chelsea and Alonso?",
+      "summary": "Usually so reserved on the touchline, not even Xabi Alonso could keep his cool when Estevao scored Chelsea's winner to complete a stunning stoppage-time turnaro...",
+      "link": "https://www.skysports.com/football/news/11095/13619340/chelsea-2-1-crystal-palace-could-dramatic-late-victory-be-turning-point-for-xabi-alonso-at-stamford-bridge",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-chelsea-estevao_7422954.jpg?20261202225443",
+      "source": "Sky Sports",
+      "time": 1796252640.0
+    },
+    {
+      "title": "Carragher: Poch doesn't know Man Utd squad and it's costing them",
+      "summary": "Jamie Carragher says Mauricio Pochettino \"doesn't know the squad\" after his team selection came under fire during Manchester United's 2-1 defeat at Newcastle, e...",
+      "link": "https://www.skysports.com/football/news/11095/13619386/man-utd-jamie-carragher-says-mauricio-pochettino-doesnt-know-his-squad-as-relegation-fears-grow-following-newcastle-loss",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-pochettino-manchester-united_7422990.jpg?20261202233252",
+      "source": "Sky Sports",
+      "time": 1796251800.0
     }
   ],
   "creators": []
