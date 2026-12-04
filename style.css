@@ -172,7 +172,9 @@ table { width: 100%; border-collapse: collapse; min-width: 520px; }
 th, td { padding: 12px 10px; text-align: center; border-bottom: 1px solid var(--line); font-size: 14px; }
 th { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; }
 th:nth-child(2), td:nth-child(2) { text-align: left; }
-td.team-cell { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.team-cell { display: flex; align-items: center; gap: 10px; font-weight: 600; }
+.team-cell a:hover { color: var(--accent); }
+table tr:hover td { background: rgba(255,255,255,.03); }
 tr:last-child td { border-bottom: 0; }
 tr.hl { background: rgba(61, 220, 132, .1); }
 td.pts { font-weight: 800; color: var(--accent); }
@@ -239,3 +241,19 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px
   .dot-no { width: 38px; height: 38px; }
   .p-name { font-size: 10px; }
 }
+
+/* ---------- League and team pages ---------- */
+.sub-title { font-size: 18px; font-weight: 800; margin: 28px 0 12px; }
+.team-head {
+  display: flex; align-items: center; gap: 22px; padding: 26px; border-radius: 22px;
+  border: 1px solid var(--line); background: radial-gradient(circle at 0% 0%, #15301f, var(--panel) 65%);
+}
+.team-head .logo { width: 84px; height: 84px; }
+.team-head h2 { font-size: clamp(24px, 4vw, 38px); font-weight: 900; }
+.team-sub { color: var(--muted); margin: 4px 0 12px; }
+.form-strip { display: flex; gap: 6px; }
+.form-dot { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; color: #04110a; }
+.form-dot.W { background: var(--accent); }
+.form-dot.D { background: #c9a227; }
+.form-dot.L { background: var(--live); color: #fff; }
+.team-tabs { margin-top: 22px; }

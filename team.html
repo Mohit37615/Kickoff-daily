@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Team | Kickoff Daily</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%BD%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="team">
+  <div id="site-header"></div>
+  <main>
+    <div class="team-head" id="team-head"></div>
+
+    <div class="tabs team-tabs">
+      <button class="tab on" data-tab="matches">Matches</button>
+      <button class="tab" data-tab="lineup">Lineup</button>
+      <button class="tab" data-tab="table">Table</button>
+    </div>
+    <div class="tab-panel" id="tab-matches"></div>
+    <div class="tab-panel" id="tab-lineup" hidden></div>
+    <div class="tab-panel" id="tab-table" hidden></div>
+  </main>
+  <div id="site-footer"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -53,7 +53,7 @@ const PAGES = [
 ];
 
 function buildHeader() {
-  const page = document.body.dataset.page;
+  const page = document.body.dataset.page === "team" ? "leagues" : document.body.dataset.page;
   const links = PAGES.map(function (p) {
     return `<a href="${p[2]}" class="${p[0] === page ? "on" : ""}">${p[1]}</a>`;
   }).join("");
@@ -154,8 +154,13 @@ function localTime(iso) {
   return new Date(iso).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 }
 
+const STATUS_MAP = {
+  FINISHED: "FT", IN_PLAY: "LIVE", PAUSED: "HT", SCHEDULED: "NS", TIMED: "NS",
+  POSTPONED: "PST", SUSPENDED: "PST", CANCELLED: "CANC"
+};
+
 function statusInfo(m) {
-  const s = m.status;
+  const s = STATUS_MAP[m.status] || m.status;
   if (["1H", "2H", "ET", "P", "LIVE", "BT"].indexOf(s) > -1) return { text: m.minute ? m.minute + "'" : "LIVE", live: true };
   if (s === "HT") return { text: "HT", live: true };
   if (["FT", "AET", "PEN"].indexOf(s) > -1) return { text: "FT", live: false };
@@ -163,6 +168,9 @@ function statusInfo(m) {
   if (s === "CANC") return { text: "Cancelled", live: false };
   return { text: localTime(m.kickoff), live: false };
 }
+
+function isFinished(m) { return ["FINISHED", "FT", "AET", "PEN"].indexOf(m.status) > -1; }
+function isUpcoming(m) { return ["SCHEDULED", "TIMED", "IN_PLAY", "PAUSED", "NS", "1H", "2H", "HT"].indexOf(m.status) > -1; }
 
 function scoreText(m) {
   return m.hs == null ? "–" : m.hs + " – " + m.as;
@@ -212,13 +220,15 @@ function showScoresPage(scores) {
   }).join("");
 }
 
-// ================= STANDINGS =================
-function tableHTML(rows, highlight) {
+// ================= TABLES AND LEAGUES =================
+function tableHTML(rows, highlightIds, code) {
   const body = rows.map(function (r) {
-    const hl = highlight && highlight.indexOf(r.team) > -1 ? "hl" : "";
+    const hl = highlightIds && highlightIds.indexOf(r.teamId) > -1 ? "hl" : "";
+    const name = code && r.teamId
+      ? `<a href="team.html?league=${esc(code)}&team=${esc(r.teamId)}">${esc(r.team)}</a>` : esc(r.team);
     return `<tr class="${hl}">
-      <td>${r.rank}</td>
-      <td class="team-cell">${logo(r.logo)}${esc(r.team)}</td>
+      <td>${esc(r.rank)}</td>
+      <td><div class="team-cell">${logo(r.logo)}${name}</div></td>
       <td>${r.p}</td><td>${r.w}</td><td>${r.d}</td><td>${r.l}</td><td>${r.gd}</td>
       <td class="pts">${r.pts}</td>
     </tr>`;
@@ -229,25 +239,145 @@ function tableHTML(rows, highlight) {
   </table></div>`;
 }
 
-function showLeaguesPage(standings) {
+// One row for a league match (results and fixtures lists)
+function leagueMatchRow(m, code) {
+  const st = statusInfo({ status: m.status, kickoff: m.date, minute: m.minute });
+  const day = m.date ? new Date(m.date).toLocaleDateString([], { day: "numeric", month: "short" }) : "";
+  const first = st.live ? st.text : (isFinished(m) ? day + " · FT" : day);
+  const centre = m.hs == null ? localTime(m.date) : m.hs + " – " + m.as;
+  return `
+    <a class="match" href="match.html?league=${esc(code)}&id=${esc(m.id)}">
+      <span class="m-status${st.live ? " live" : ""}">${esc(first)}</span>
+      <span class="m-team">${logo(m.homeLogo)}<span>${esc(m.home)}</span></span>
+      <span class="m-score">${esc(centre)}</span>
+      <span class="m-team away"><span>${esc(m.away)}</span>${logo(m.awayLogo)}</span>
+    </a>`;
+}
+
+function matchListHTML(title, list, code) {
+  if (!list.length) return "";
+  return `<h3 class="sub-title">${esc(title)}</h3>
+    <div class="league-block">${list.map(function (m) { return leagueMatchRow(m, code); }).join("")}</div>`;
+}
+
+function byDate(a, b) { return String(a.date).localeCompare(String(b.date)); }
+
+async function showLeaguesPage() {
   const tabs = $("league-tabs");
-  const table = $("league-table");
-  if (!tabs || !table) return;
-  const leagues = standings && standings.leagues ? standings.leagues : [];
-  if (!leagues.length) {
-    table.innerHTML = `<p class="empty">League tables are not available yet.</p>`;
+  const body = $("league-body");
+  if (!tabs || !body) return;
+  const index = await loadJSON("data/leagues.json");
+  const list = index && index.leagues ? index.leagues : [];
+  if (!list.length) {
+    body.innerHTML = `<p class="empty">League tables are not available yet.</p>`;
     return;
   }
-  function pick(i) {
-    tabs.innerHTML = leagues.map(function (l, n) {
-      return `<button class="tab${n === i ? " on" : ""}" data-i="${n}">${esc(l.name)}</button>`;
+  async function pick(code) {
+    history.replaceState(null, "", "#" + code);
+    tabs.innerHTML = list.map(function (l) {
+      return `<button class="tab${l.code === code ? " on" : ""}" data-code="${esc(l.code)}">${esc(l.name)}</button>`;
     }).join("");
     Array.from(tabs.querySelectorAll(".tab")).forEach(function (b) {
-      b.onclick = function () { pick(Number(b.dataset.i)); };
+      b.onclick = function () { pick(b.dataset.code); };
     });
-    table.innerHTML = tableHTML(leagues[i].rows, null);
+    body.innerHTML = `<p class="empty">Loading...</p>`;
+    const data = await loadJSON("data/league-" + code + ".json");
+    if (!data || !data.table) {
+      body.innerHTML = `<p class="empty">This league is not available right now.</p>`;
+      return;
+    }
+    const matches = data.matches || [];
+    const results = matches.filter(isFinished).sort(byDate).reverse().slice(0, 8);
+    const upcoming = matches.filter(isUpcoming).sort(byDate).slice(0, 8);
+    body.innerHTML = `<h3 class="sub-title">Table</h3>
+      <p class="page-intro">Click a team to see its matches and lineups.</p>
+      ${tableHTML(data.table, null, code)}
+      ${matchListHTML("Latest results", results, code)}
+      ${matchListHTML("Upcoming matches", upcoming, code)}`;
   }
-  pick(0);
+  const wanted = location.hash.slice(1);
+  pick(list.some(function (l) { return l.code === wanted; }) ? wanted : list[0].code);
+}
+
+// ================= TEAM PAGE =================
+function formStrip(games, teamId) {
+  return games.map(function (m) {
+    const mine = String(m.homeId) === String(teamId) ? m.hs : m.as;
+    const theirs = String(m.homeId) === String(teamId) ? m.as : m.hs;
+    const r = mine > theirs ? "W" : (mine < theirs ? "L" : "D");
+    return `<span class="form-dot ${r}">${r}</span>`;
+  }).join("");
+}
+
+async function showTeamPage() {
+  const head = $("team-head");
+  if (!head) return;
+  const params = new URLSearchParams(location.search);
+  const code = params.get("league");
+  const teamId = params.get("team");
+  const data = code ? await loadJSON("data/league-" + code + ".json") : null;
+  const row = data && data.table ? data.table.find(function (r) { return String(r.teamId) === String(teamId); }) : null;
+  if (!row) {
+    head.innerHTML = `<p class="empty" style="width:100%">Team not found. <a href="leagues.html" style="color:var(--accent)">Back to leagues</a></p>`;
+    return;
+  }
+  document.title = row.team + " | Kickoff Daily";
+  const games = (data.matches || []).filter(function (m) {
+    return String(m.homeId) === String(teamId) || String(m.awayId) === String(teamId);
+  }).sort(byDate);
+  const finished = games.filter(isFinished);
+  const results = finished.slice().reverse();
+  const upcoming = games.filter(isUpcoming);
+
+  head.innerHTML = `
+    ${logo(row.logo)}
+    <div>
+      <h2>${esc(row.team)}</h2>
+      <div class="team-sub">${esc(data.name)} · #${esc(row.rank)} · ${esc(row.pts)} pts · ${esc(row.p)} played</div>
+      <div class="form-strip">${formStrip(finished.slice(-5), teamId)}</div>
+    </div>`;
+
+  $("tab-matches").innerHTML =
+    (matchListHTML("Upcoming matches", upcoming.slice(0, 6), code) || "") +
+    (matchListHTML("Results", results.slice(0, 8), code) || "") ||
+    `<p class="empty">No matches found for this team.</p>`;
+
+  // Lineups of recent matches that have one
+  const lineups = data.lineups || {};
+  const withLineup = results.filter(function (m) { return lineups[m.id]; }).slice(0, 5);
+  const lineupBox = $("tab-lineup");
+  if (!withLineup.length) {
+    lineupBox.innerHTML = `<p class="empty">No lineups saved for this team yet. Lineups appear here for matches where the data provider publishes them.</p>`;
+  } else {
+    let chosen = 0;
+    function drawLineup() {
+      const m = withLineup[chosen];
+      const side = String(m.homeId) === String(teamId) ? "home" : "away";
+      const opponent = side === "home" ? m.away : m.home;
+      lineupBox.innerHTML = `
+        <div class="tabs">${withLineup.map(function (g, i) {
+          const opp = String(g.homeId) === String(teamId) ? g.away : g.home;
+          return `<button class="tab${i === chosen ? " on" : ""}" data-i="${i}">vs ${esc(opp)}</button>`;
+        }).join("")}</div>
+        <div class="page-intro">${esc(row.team)} vs ${esc(opponent)} · ${esc(m.hs)} – ${esc(m.as)}</div>
+        ${pitchHTML(lineups[m.id][side])}`;
+      Array.from(lineupBox.querySelectorAll("[data-i]")).forEach(function (b) {
+        b.onclick = function () { chosen = Number(b.dataset.i); drawLineup(); };
+      });
+    }
+    drawLineup();
+  }
+
+  $("tab-table").innerHTML = tableHTML(data.table, [row.teamId], code);
+
+  Array.from(document.querySelectorAll("[data-tab]")).forEach(function (btn) {
+    btn.onclick = function () {
+      Array.from(document.querySelectorAll("[data-tab]")).forEach(function (b) { b.classList.remove("on"); });
+      Array.from(document.querySelectorAll(".tab-panel")).forEach(function (p) { p.hidden = true; });
+      btn.classList.add("on");
+      $("tab-" + btn.dataset.tab).hidden = false;
+    };
+  });
 }
 
 // ================= MATCH PAGE =================
@@ -284,21 +414,43 @@ function pitchHTML(side) {
     ${subs ? `<h3 style="margin:22px 0 4px">Substitutes</h3><div class="subs">${subs}</div>` : ""}`;
 }
 
-function showMatchPage(scores, standings) {
+async function showMatchPage(scores) {
   const head = $("match-head");
   if (!head) return;
-  const id = new URLSearchParams(location.search).get("id");
-  const matches = scores && scores.matches ? scores.matches : [];
-  const m = matches.find(function (x) { return String(x.id) === String(id); });
+  const params = new URLSearchParams(location.search);
+  const code = params.get("league");
+  const id = params.get("id");
+  let m = null;
+  let table = null;
+
+  if (code) {
+    const data = await loadJSON("data/league-" + code + ".json");
+    const raw = data && data.matches ? data.matches.find(function (x) { return String(x.id) === String(id); }) : null;
+    if (raw) {
+      m = { id: raw.id, home: raw.home, away: raw.away, homeLogo: raw.homeLogo, awayLogo: raw.awayLogo,
+            homeId: raw.homeId, awayId: raw.awayId, hs: raw.hs, as: raw.as, status: raw.status,
+            minute: raw.minute, kickoff: raw.date, league: data.name, venue: raw.venue, referee: raw.referee,
+            lineups: (data.lineups || {})[raw.id] || null };
+      table = data.table;
+    }
+  } else {
+    const list = scores && scores.matches ? scores.matches : [];
+    m = list.find(function (x) { return String(x.id) === String(id); }) || null;
+  }
+
   if (!m) {
-    head.innerHTML = `<p class="empty" style="grid-column:1/-1">Match not found. Only current matches are listed. <a href="scores.html" style="color:var(--accent)">Back to scores</a></p>`;
+    head.innerHTML = `<p class="empty" style="grid-column:1/-1">Match not found. <a href="scores.html" style="color:var(--accent)">Back to scores</a></p>`;
     return;
   }
   const st = statusInfo(m);
+  function teamBox(name, logoUrl, teamId) {
+    const label = code && teamId ? `<a href="team.html?league=${esc(code)}&team=${esc(teamId)}">${esc(name)}</a>` : esc(name);
+    return `<div class="mh-team">${logo(logoUrl)}<span>${label}</span></div>`;
+  }
   head.innerHTML = `
-    <div class="mh-team">${logo(m.homeLogo)}<span>${esc(m.home)}</span></div>
+    ${teamBox(m.home, m.homeLogo, m.homeId)}
     <div><div class="mh-score">${scoreText(m)}</div><div class="mh-status${st.live ? " live" : ""}">${esc(st.text)}</div></div>
-    <div class="mh-team">${logo(m.awayLogo)}<span>${esc(m.away)}</span></div>`;
+    ${teamBox(m.away, m.awayLogo, m.awayId)}`;
   $("match-comp").textContent = m.league || "";
   document.title = m.home + " vs " + m.away + " | Kickoff Daily";
 
@@ -316,11 +468,9 @@ function showMatchPage(scores, standings) {
   }
   drawLineups();
 
-  const league = standings && standings.leagues
-    ? standings.leagues.find(function (l) { return String(l.id) === String(m.leagueId); }) : null;
-  $("tab-standings").innerHTML = league
-    ? tableHTML(league.rows, [m.home, m.away])
-    : `<p class="empty">No table available for this competition.</p>`;
+  $("tab-standings").innerHTML = table
+    ? tableHTML(table, [m.homeId, m.awayId], code)
+    : `<p class="empty">Open the <a href="leagues.html" style="color:var(--accent)">Leagues page</a> for full tables.</p>`;
 
   const kick = m.kickoff ? new Date(m.kickoff).toLocaleString([], { weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) : "-";
   $("tab-details").innerHTML = `
@@ -345,7 +495,6 @@ async function init() {
   const page = document.body.dataset.page;
   const news = await loadJSON("data/news.json");
   const scores = await loadJSON("data/scores.json");
-  const standings = await loadJSON("data/standings.json");
 
   if (page === "home") {
     const featured = (await loadJSON("data/featured.json")) || [];
@@ -364,9 +513,10 @@ async function init() {
   }
   if (page === "international") showNews(news && news.international, "international-news");
   if (page === "club") showNews(news && news.club, "club-news");
-  if (page === "leagues") showLeaguesPage(standings);
+  if (page === "leagues") showLeaguesPage();
+  if (page === "team") showTeamPage();
   if (page === "scores") showScoresPage(scores);
-  if (page === "match") showMatchPage(scores, standings);
+  if (page === "match") showMatchPage(scores);
 
   buildFooter(news);
 }
