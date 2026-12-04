@@ -1,22 +1,35 @@
-name: Update news
+name: Update data
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: update-data
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python fetch_news.py
-      - run: |
+      - name: News
+        run: python fetch_news.py
+      - name: Football data
+        continue-on-error: true
+        env:
+          FOOTBALLDATA_KEY: ${{ secrets.FOOTBALLDATA_KEY }}
+          APIFOOTBALL_KEY: ${{ secrets.APIFOOTBALL_KEY }}
+        run: python fetch_football.py
+      - name: Save the new files
+        run: |
           git config user.name "news-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/news.json
-          git diff --cached --quiet || git commit -m "Update news"
+          git add data
+          git diff --cached --quiet || git commit -m "Update data"
+          git pull --rebase
           git push
