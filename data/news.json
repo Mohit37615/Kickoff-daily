@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-04 23:54 UTC",
+  "updated": "2026-12-05 07:42 UTC",
   "latest": [
+    {
+      "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
+      "summary": "At every club, there is The Goalkeepers Union - a group of solidarity amongst the players tasked with keeping the ball out the net. Even at a club like Manchest...",
+      "link": "https://www.skysports.com/football/news/11095/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-city_7424527.jpg?20261204194911",
+      "source": "Sky Sports",
+      "time": 1796454000.0
+    },
+    {
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
+      "source": "BBC Sport",
+      "time": 1796453278.0
+    },
     {
       "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
       "summary": "Olise strike helps Bayern reclaim top spot in BundesligaPobega earns Bologna 1-0 win against Roma in Serie ABayern Munich scraped past promoted Paderborn 1-0 on...",
@@ -112,22 +128,6 @@
       "image": "",
       "source": "The Guardian",
       "time": 1796407952.0
-    },
-    {
-      "title": "Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
-      "summary": "The Magpies have not won a league Tyne-Wear derby since 2011 but will be favourites when they host Le Bris’s injury-hit sideAfter spending much of his life base...",
-      "link": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796406039.0
-    },
-    {
-      "title": "Wilfried Nancy tapped to lead LAFC in first job since 33-day stint at Celtic",
-      "summary": "Head coach thrived in MLS with Columbus from 2023-25Celtic spell ended after just eight matches in chargeWilfried Nancy has been appointed to lead Major League ...",
-      "link": "https://www.theguardian.com/football/2026/dec/04/wilfried-nancy-lafc-mls-job-celtic",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796405688.0
     }
   ],
   "international": [
@@ -146,14 +146,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fd9/live/b650bea0-ef16-11f1-ac3d-8f9cc99cd63e.jpg",
       "source": "BBC Sport",
       "time": 1796307856.0
-    },
-    {
-      "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-      "summary": "A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the USA well-organized, composed Jamaica side scored their first-...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796184786.0
     },
     {
       "title": "Renée Slegers departs Arsenal plus the World Cup playoffs – Women’s Football Weekly",
@@ -190,6 +182,22 @@
   ],
   "club": [
     {
+      "title": "Goalkeepers Union! How Donnarumma uses his Man City mates to defy doubters",
+      "summary": "At every club, there is The Goalkeepers Union - a group of solidarity amongst the players tasked with keeping the ball out the net. Even at a club like Manchest...",
+      "link": "https://www.skysports.com/football/news/11095/13620079/man-city-goalkeepers-interview-gianluigi-donnarumma-geronimo-rulli-and-marcus-bettinelli-discuss-how-they-drive-each-other-on",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-city_7424527.jpg?20261204194911",
+      "source": "Sky Sports",
+      "time": 1796454000.0
+    },
+    {
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+      "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg",
+      "source": "BBC Sport",
+      "time": 1796453278.0
+    },
+    {
       "title": "European football: Bayern scrape past Paderborn as Bologna hand Roma first defeat",
       "summary": "Olise strike helps Bayern reclaim top spot in BundesligaPobega earns Bologna 1-0 win against Roma in Serie ABayern Munich scraped past promoted Paderborn 1-0 on...",
       "link": "https://www.theguardian.com/football/2026/dec/04/european-football-bayern-munich-paderborn-bologna-roma-psg",
@@ -300,22 +308,6 @@
       "image": "",
       "source": "The Guardian",
       "time": 1796407952.0
-    },
-    {
-      "title": "Sunderland in choppy waters as Jaissle eyes ‘big chance’ to end Newcastle’s wait",
-      "summary": "The Magpies have not won a league Tyne-Wear derby since 2011 but will be favourites when they host Le Bris’s injury-hit sideAfter spending much of his life base...",
-      "link": "https://www.theguardian.com/football/2026/dec/04/newcastle-sunderland-regis-le-bris-matthias-jaissle-premier-league",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796406039.0
-    },
-    {
-      "title": "Wilfried Nancy tapped to lead LAFC in first job since 33-day stint at Celtic",
-      "summary": "Head coach thrived in MLS with Columbus from 2023-25Celtic spell ended after just eight matches in chargeWilfried Nancy has been appointed to lead Major League ...",
-      "link": "https://www.theguardian.com/football/2026/dec/04/wilfried-nancy-lafc-mls-job-celtic",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796405688.0
     }
   ],
   "creators": []
