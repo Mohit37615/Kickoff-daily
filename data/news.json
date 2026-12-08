@@ -1,37 +1,85 @@
 {
-  "updated": "2026-12-08 05:00 UTC",
+  "updated": "2026-12-08 16:41 UTC",
   "latest": [
     {
-      "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
-      "summary": "With the midseason point ahead, Bill Connelly assesses which Premier League team has benefited the most from summer transfers, who has suffered far more than ex...",
-      "link": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796705059.0
+      "title": "Swindon appoint Woodman as new manager",
+      "summary": "Swindon Town appoint former Bromley boss Andy Woodman as their new manager on a deal until 2028.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd3/live/cc21a270-f322-11f1-b94d-ad6c8e568ee6.jpg",
+      "source": "BBC Sport",
+      "time": 1796746868.0
     },
     {
-      "title": "Messi struggled to find 'joy' on pitch in difficult end to Miami season",
-      "summary": "Lionel Messi said Monday he struggled to find happiness playing football following the death of his father, Jorge Messi, in August, as he looked back on a diffi...",
-      "link": "https://www.espn.com/soccer/story/_/id/50716806/messi-joy-struggling-end-miami-season",
+      "title": "Champions League live updates: Barcelona host Man City in huge clash",
+      "summary": "Matchday 6 of the UEFA Champions League begins, with huge matches such as Barcelona vs. Manchester City and Paris Saint-Germain vs. Aston Villa.",
+      "link": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
       "image": "",
       "source": "ESPN",
-      "time": 1796694423.0
+      "time": 1796746534.0
     },
     {
-      "title": "Spurs rising, Arsenal waning after derby draw? Man United win after fan protests",
-      "summary": "Arsenal are still overwhelming title favorites again this season, but Tottenham showed they are very much on the way back up. Plus: An 11-goal LaLiga thriller a...",
-      "link": "https://www.espn.com/soccer/story/_/id/50710426/arsenal-tottenham-man-united-protest-man-city-charges",
+      "title": "One flaw for every Champions League front-runner: Why might they not win it all?",
+      "summary": "There's no obvious favorite to win the UEFA Champions League this season anymore.",
+      "link": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
       "image": "",
       "source": "ESPN",
-      "time": 1796694036.0
+      "time": 1796746534.0
     },
     {
-      "title": "Messi commits to Inter Miami's MLS Sprint Season amid reports of possible move",
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 fi...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg",
+      "source": "BBC Sport",
+      "time": 1796746265.0
+    },
+    {
+      "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
+      "summary": "Kilmarnock took only four days to choose for David Gray as their new manager, but what does the former Hibernian head coach bring to Rugby Park and why has he b...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f6/live/76a89380-f318-11f1-88b9-059a8c8889e3.jpg",
+      "source": "BBC Sport",
+      "time": 1796745116.0
+    },
+    {
+      "title": "Rice pens new Arsenal contract as he seeks second Premier League title",
+      "summary": "Arsenal midfielder Declan Rice has signed a new long-term contract, the club confirmed on Tuesday.",
+      "link": "https://www.espn.com/soccer/story/_/id/50130964/declan-rice-arsenal-contract-premier-league",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796744774.0
+    },
+    {
+      "title": "Messi commits to Inter Miami's MLS sprint season amid possible move reports",
       "summary": "Lionel Messi confirmed his commitment to Inter Miami for the 2027 sprint season, targeting two titles, including the Concacaf Champions Cup, early next year.",
       "link": "https://www.espn.com/soccer/story/_/id/50718135/messi-reaffirms-inter-miami-commitment-2027-sprint-season",
       "image": "",
       "source": "ESPN",
-      "time": 1796693965.0
+      "time": 1796744774.0
+    },
+    {
+      "title": "Real Madrid president Pérez ruptures Achilles, undergoes surgery",
+      "summary": "Florentino Pérez has undergone surgery on a ruptured Achilles tendon, Real Madrid have announced.",
+      "link": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796744774.0
+    },
+    {
+      "title": "Arteta sidesteps questions about Vinícius Júnior's future",
+      "summary": "Mikel Arteta has sidestepped questions on Vinícius Júnior's future after Arsenal failed with a move to sign the Real Madrid winger last summer.",
+      "link": "https://www.espn.com/soccer/story/_/id/50722349/arsenal-vinicius-junior-real-madrid-transfer-rumours",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796744774.0
+    },
+    {
+      "title": "Alisson confirms Liverpool contract talks, says club want him to stay",
+      "summary": "Alisson Becker has confirmed talks remain ongoing with Liverpool over a new contract and says the club have shown they want him to stay at Anfield.",
+      "link": "https://www.espn.com/soccer/story/_/id/50722249/alisson-liverpool-premier-league",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796744774.0
     },
     {
       "title": "FA Cup draw: United to face Chelsea in blockbuster tie, Liverpool get Forest",
@@ -39,7 +87,7 @@
       "link": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
       "image": "",
       "source": "ESPN",
-      "time": 1796693965.0
+      "time": 1796744774.0
     },
     {
       "title": "Pochettino: Man United pre-match plans unchanged after fan protest",
@@ -47,31 +95,7 @@
       "link": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest",
       "image": "",
       "source": "ESPN",
-      "time": 1796693965.0
-    },
-    {
-      "title": "Billionaire Jeff Bezos-backed consortium gets approval to buy Liverpool stake",
-      "summary": "Liverpool have confirmed regulatory approval has been granted for a consortium which includes Amazon founder Jeff Bezos to complete its purchase of 38% of the c...",
-      "link": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796693965.0
-    },
-    {
-      "title": "Artan, WC ref barred from entering U.S., set to make UEFA history",
-      "summary": "Somalia's Omar Artan, who was denied entry to the United States to officiate at the World Cup, will make history by refereeing Thursday night's Conference Leagu...",
-      "link": "https://www.espn.com/soccer/story/_/id/50717263/omar-artan-somalia-world-cup-conference-league",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796693965.0
-    },
-    {
-      "title": "USWNT adds April games with Nigeria, Uruguay as part of WWC prep",
-      "summary": "The United States will play Nigeria twice in California, and Uruguay in Austin, Texas, in April as part of its 2027 Women's World Cup preparations.",
-      "link": "https://www.espn.com/soccer/story/_/id/50715700/uswnt-april-games-nigeria-uruguay-world-cup",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796693965.0
+      "time": 1796744774.0
     },
     {
       "title": "📈 Ranking every Women's World Cup mascot",
@@ -79,55 +103,31 @@
       "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
       "image": "",
       "source": "ESPN",
-      "time": 1796693965.0
+      "time": 1796744774.0
     },
     {
-      "title": "What the Premier League's 958-page report tells us, and what it doesn't",
-      "summary": "On Sunday, the Premier League released the full report of the case that resulted in Man City being found guilty of hundreds of financial charges.",
-      "link": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report",
+      "title": "Manchester United fan group rules out Carrington protest before Leipzig game",
+      "summary": "Pochettino says preparations will not changeUnited face RB Leipzig in the Champions LeagueThe organisers of the protest at Manchester United’s training ground i...",
+      "link": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
       "image": "",
-      "source": "ESPN",
-      "time": 1796686403.0
+      "source": "The Guardian",
+      "time": 1796743719.0
     },
     {
-      "title": "Somali ref denied World Cup duty is given Conference League game",
-      "summary": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2x612pjx2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e587/live/c2541be0-f27a-11f1-afc8-1fa1277e7603.jpg",
-      "source": "BBC Sport",
-      "time": 1796684677.0
-    },
-    {
-      "title": "Everything you need to know about 2027 Women's World Cup after UEFA playoffs",
-      "summary": "The 2027 FIFA Women's World Cup in Brazil is fast approaching, so here is everything you need to know about the format and teams.",
-      "link": "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796682967.0
-    },
-    {
-      "title": "Derby draw would dent Arsenal's title hopes -- if they had any title challengers",
-      "summary": "Arsenal's North London derby draw was another moment for a title rival to capitalize on, except no one in the Premier League looks capable of doing so.",
-      "link": "https://www.espn.com/soccer/story/_/id/50705818/arsenal-tottenham-north-london-derby-draw",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796682920.0
-    },
-    {
-      "title": "Conference semifinal talking points: Final four on the verge of first MLS Cup",
-      "summary": "The last four standing in the MLS Cup playoffs have never lifted the trophy before. How did they get this far? ESPN looks back at the conference semis.",
-      "link": "https://www.espn.com/soccer/story/_/id/50714379/mls-conference-semifinals-final-four-mls-cup",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796682895.0
-    },
-    {
-      "title": "Penalties, retakes, red cards and VAR drama as Rangers go top at Hibs",
-      "summary": "Rangers returned to the top of the Scottish Premiership after a chaotic encounter with Hibernian, with Ryan Naderi scoring twice from the penalty spot in a 2-1 ...",
-      "link": "https://www.skysports.com/football/hibernian-vs-rangers/report/558432",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-gers-ryan-naderi_7427374.jpg?20261207204129",
+      "title": "Man Utd latest: Yoro's injury timeline revealed",
+      "summary": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
       "source": "Sky Sports",
-      "time": 1796680200.0
+      "time": 1796741460.0
+    },
+    {
+      "title": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
+      "summary": "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas set-upA few minutes before ...",
+      "link": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
+      "image": "",
+      "source": "The Guardian",
+      "time": 1796738441.0
     }
   ],
   "international": [
@@ -137,7 +137,39 @@
       "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
       "image": "",
       "source": "ESPN",
-      "time": 1796693965.0
+      "time": 1796744774.0
+    },
+    {
+      "title": "Carla Ward shapes golden generation as Republic of Ireland head to World Cup",
+      "summary": "Head coach has proved to be what the team needed, helped by Irish greats Katie McCabe and Denise O’SullivanWhen the final whistle blew on Saturday at a sold-out...",
+      "link": "https://www.theguardian.com/football/2026/dec/08/carla-ward-shapes-golden-generation-as-republic-of-ireland-head-to-world-cup",
+      "image": "",
+      "source": "The Guardian",
+      "time": 1796732040.0
+    },
+    {
+      "title": "When is the Women's World Cup draw and how does it work?",
+      "summary": "Our Ask Me Anything team tell you all you need to know ahead of the Women's World Cup draw.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvglrd20x96go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e2/live/cb0f1230-f17b-11f1-99a1-253766e7ad8b.jpg",
+      "source": "BBC Sport",
+      "time": 1796729627.0
+    },
+    {
+      "title": "England and Republic of Ireland book World Cup spots – Women’s Football Weekly",
+      "summary": "Faye Carruthers is joined by Suzy Wrack, Emma Sanders and Sophie Downey to discuss World Cup qualification for England and the Republic of IrelandEngland are he...",
+      "link": "https://www.theguardian.com/football/audio/2026/dec/08/england-and-republic-of-ireland-book-world-cup-spots-womens-football-weekly",
+      "image": "",
+      "source": "The Guardian",
+      "time": 1796727496.0
+    },
+    {
+      "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+      "summary": "Here's everything you need to know about Friday's draw, from seedings to what U.S. fans should be watching for.",
+      "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796719605.0
     },
     {
       "title": "Somali ref denied World Cup duty is given Conference League game",
@@ -146,14 +178,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e587/live/c2541be0-f27a-11f1-afc8-1fa1277e7603.jpg",
       "source": "BBC Sport",
       "time": 1796684677.0
-    },
-    {
-      "title": "Everything you need to know about 2027 Women's World Cup after UEFA playoffs",
-      "summary": "The 2027 FIFA Women's World Cup in Brazil is fast approaching, so here is everything you need to know about the format and teams.",
-      "link": "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796682967.0
     },
     {
       "title": "England to host Nations League finals if Three Lions beat Norway",
@@ -180,14 +204,6 @@
       "time": 1796634031.0
     },
     {
-      "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
-      "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjn503wx9qnyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c379/live/57038dd0-f1a3-11f1-b840-d5fc1d3f36fd.jpg",
-      "source": "BBC Sport",
-      "time": 1796583389.0
-    },
-    {
       "title": "All you need to know about 2027 Women's World Cup",
       "summary": "Our Ask Me Anything team take a look at everything you need to know for the 2027 Women's World Cup.",
       "link": "https://www.bbc.co.uk/sport/football/articles/clyk6wpppxeo?at_medium=RSS&at_campaign=rss",
@@ -210,88 +226,88 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg",
       "source": "BBC Sport",
       "time": 1796544962.0
-    },
-    {
-      "title": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-      "summary": "England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excelThe World Cup starts no...",
-      "link": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796544050.0
-    },
-    {
-      "title": "Sluggish USWNT lose 1-0 to Jamaica: what went wrong and what does it mean for the World Cup?",
-      "summary": "A fantastic Jamaica performance saw the Reggae Girlz get their first-ever goal and win against the USA well-organized, composed Jamaica side scored their first-...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/uswnt-jamaica-concacaf-world-cup",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796184786.0
-    },
-    {
-      "title": "Renée Slegers departs Arsenal plus the World Cup playoffs – Women’s Football Weekly",
-      "summary": "Faye Carruthers is joined by Suzy Wrack, Tim Stillman and Ameé Ruszkai to discuss Renée Slegers’ exit from Arsenal, Crystal Palace’s points deduction and the fi...",
-      "link": "https://www.theguardian.com/football/audio/2026/dec/01/renee-slegers-departs-arsenal-plus-world-cup-playoffs-womens-football-weekly-podcast",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796130870.0
-    },
-    {
-      "title": "‘It gives motivation to other girls’: Malawi ready to scorch a trail at the 2027 World Cup",
-      "summary": "Last year the Scorchers needed a playoff to make their first Wafcon. Next year they’ll be on the global stage in BrazilThere is anticipation in the air. Malawi ...",
-      "link": "https://www.theguardian.com/football/2026/dec/01/malawi-ready-to-scorch-a-trail-at-2027-womens-world-cup",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796124458.0
-    },
-    {
-      "title": "Scotland start and finish qualifying against Malta",
-      "summary": "Scotland will start and finish their Euro 2028 qualifying campaign against Malta, with the other Group J minnows, Latvia, being the first of the four opponents ...",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cv2d98z6lr5zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44cd/live/bd8454e0-f239-11f1-9612-abaec9679cc0.jpg",
-      "source": "BBC Sport",
-      "time": 1796646736.0
-    },
-    {
-      "title": "Denmark eye revenge over Scotland in Euro 2028 qualifying - Riemer",
-      "summary": "Denmark manager Brian Riemer says they will be out for revenge over Scotland, who they will face in Euro 2028 qualifying.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmp3e8yvx2glo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6de/live/2519f7f0-f1cb-11f1-aaf7-65b2a1633953.jpg",
-      "source": "BBC Sport",
-      "time": 1796632012.0
     }
   ],
   "club": [
     {
-      "title": "Grading Premier League summer transfers: Which clubs, players have been hits?",
-      "summary": "With the midseason point ahead, Bill Connelly assesses which Premier League team has benefited the most from summer transfers, who has suffered far more than ex...",
-      "link": "https://www.espn.com/soccer/story/_/id/50674582/premier-league-transfer-grades-ratings-analysis",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796705059.0
+      "title": "Swindon appoint Woodman as new manager",
+      "summary": "Swindon Town appoint former Bromley boss Andy Woodman as their new manager on a deal until 2028.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6vg2zm0rl4jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9dd3/live/cc21a270-f322-11f1-b94d-ad6c8e568ee6.jpg",
+      "source": "BBC Sport",
+      "time": 1796746868.0
     },
     {
-      "title": "Messi struggled to find 'joy' on pitch in difficult end to Miami season",
-      "summary": "Lionel Messi said Monday he struggled to find happiness playing football following the death of his father, Jorge Messi, in August, as he looked back on a diffi...",
-      "link": "https://www.espn.com/soccer/story/_/id/50716806/messi-joy-struggling-end-miami-season",
+      "title": "Champions League live updates: Barcelona host Man City in huge clash",
+      "summary": "Matchday 6 of the UEFA Champions League begins, with huge matches such as Barcelona vs. Manchester City and Paris Saint-Germain vs. Aston Villa.",
+      "link": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
       "image": "",
       "source": "ESPN",
-      "time": 1796694423.0
+      "time": 1796746534.0
     },
     {
-      "title": "Spurs rising, Arsenal waning after derby draw? Man United win after fan protests",
-      "summary": "Arsenal are still overwhelming title favorites again this season, but Tottenham showed they are very much on the way back up. Plus: An 11-goal LaLiga thriller a...",
-      "link": "https://www.espn.com/soccer/story/_/id/50710426/arsenal-tottenham-man-united-protest-man-city-charges",
+      "title": "One flaw for every Champions League front-runner: Why might they not win it all?",
+      "summary": "There's no obvious favorite to win the UEFA Champions League this season anymore.",
+      "link": "https://www.espn.com/soccer/story/_/id/50717378/champions-league-arsenal-barcelona-madrid-psg-bayern",
       "image": "",
       "source": "ESPN",
-      "time": 1796694036.0
+      "time": 1796746534.0
     },
     {
-      "title": "Messi commits to Inter Miami's MLS Sprint Season amid reports of possible move",
+      "title": "Manchester City say their defence is irrefutable - this is their argument",
+      "summary": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 fi...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7d4/live/eb3d5d90-f31b-11f1-b94d-ad6c8e568ee6.jpg",
+      "source": "BBC Sport",
+      "time": 1796746265.0
+    },
+    {
+      "title": "A Gray choice or the right tune for Bowie's Kilmarnock?",
+      "summary": "Kilmarnock took only four days to choose for David Gray as their new manager, but what does the former Hibernian head coach bring to Rugby Park and why has he b...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr782q6d955wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f6/live/76a89380-f318-11f1-88b9-059a8c8889e3.jpg",
+      "source": "BBC Sport",
+      "time": 1796745116.0
+    },
+    {
+      "title": "Rice pens new Arsenal contract as he seeks second Premier League title",
+      "summary": "Arsenal midfielder Declan Rice has signed a new long-term contract, the club confirmed on Tuesday.",
+      "link": "https://www.espn.com/soccer/story/_/id/50130964/declan-rice-arsenal-contract-premier-league",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796744774.0
+    },
+    {
+      "title": "Messi commits to Inter Miami's MLS sprint season amid possible move reports",
       "summary": "Lionel Messi confirmed his commitment to Inter Miami for the 2027 sprint season, targeting two titles, including the Concacaf Champions Cup, early next year.",
       "link": "https://www.espn.com/soccer/story/_/id/50718135/messi-reaffirms-inter-miami-commitment-2027-sprint-season",
       "image": "",
       "source": "ESPN",
-      "time": 1796693965.0
+      "time": 1796744774.0
+    },
+    {
+      "title": "Real Madrid president Pérez ruptures Achilles, undergoes surgery",
+      "summary": "Florentino Pérez has undergone surgery on a ruptured Achilles tendon, Real Madrid have announced.",
+      "link": "https://www.espn.com/soccer/story/_/id/50721192/real-madrid-florentino-perez-achilles",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796744774.0
+    },
+    {
+      "title": "Arteta sidesteps questions about Vinícius Júnior's future",
+      "summary": "Mikel Arteta has sidestepped questions on Vinícius Júnior's future after Arsenal failed with a move to sign the Real Madrid winger last summer.",
+      "link": "https://www.espn.com/soccer/story/_/id/50722349/arsenal-vinicius-junior-real-madrid-transfer-rumours",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796744774.0
+    },
+    {
+      "title": "Alisson confirms Liverpool contract talks, says club want him to stay",
+      "summary": "Alisson Becker has confirmed talks remain ongoing with Liverpool over a new contract and says the club have shown they want him to stay at Anfield.",
+      "link": "https://www.espn.com/soccer/story/_/id/50722249/alisson-liverpool-premier-league",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796744774.0
     },
     {
       "title": "FA Cup draw: United to face Chelsea in blockbuster tie, Liverpool get Forest",
@@ -299,7 +315,7 @@
       "link": "https://www.espn.com/soccer/story/_/id/50715521/fa-cup-draw-liverpool-man-united-chelsea",
       "image": "",
       "source": "ESPN",
-      "time": 1796693965.0
+      "time": 1796744774.0
     },
     {
       "title": "Pochettino: Man United pre-match plans unchanged after fan protest",
@@ -307,87 +323,39 @@
       "link": "https://www.espn.com/soccer/story/_/id/50714433/mauricio-pochettino-man-united-match-plans-fan-protest",
       "image": "",
       "source": "ESPN",
-      "time": 1796693965.0
+      "time": 1796744774.0
     },
     {
-      "title": "Billionaire Jeff Bezos-backed consortium gets approval to buy Liverpool stake",
-      "summary": "Liverpool have confirmed regulatory approval has been granted for a consortium which includes Amazon founder Jeff Bezos to complete its purchase of 38% of the c...",
-      "link": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796693965.0
-    },
-    {
-      "title": "Artan, WC ref barred from entering U.S., set to make UEFA history",
-      "summary": "Somalia's Omar Artan, who was denied entry to the United States to officiate at the World Cup, will make history by refereeing Thursday night's Conference Leagu...",
-      "link": "https://www.espn.com/soccer/story/_/id/50717263/omar-artan-somalia-world-cup-conference-league",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796693965.0
-    },
-    {
-      "title": "USWNT adds April games with Nigeria, Uruguay as part of WWC prep",
-      "summary": "The United States will play Nigeria twice in California, and Uruguay in Austin, Texas, in April as part of its 2027 Women's World Cup preparations.",
-      "link": "https://www.espn.com/soccer/story/_/id/50715700/uswnt-april-games-nigeria-uruguay-world-cup",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796693965.0
-    },
-    {
-      "title": "What the Premier League's 958-page report tells us, and what it doesn't",
-      "summary": "On Sunday, the Premier League released the full report of the case that resulted in Man City being found guilty of hundreds of financial charges.",
-      "link": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796686403.0
-    },
-    {
-      "title": "Derby draw would dent Arsenal's title hopes -- if they had any title challengers",
-      "summary": "Arsenal's North London derby draw was another moment for a title rival to capitalize on, except no one in the Premier League looks capable of doing so.",
-      "link": "https://www.espn.com/soccer/story/_/id/50705818/arsenal-tottenham-north-london-derby-draw",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796682920.0
-    },
-    {
-      "title": "Conference semifinal talking points: Final four on the verge of first MLS Cup",
-      "summary": "The last four standing in the MLS Cup playoffs have never lifted the trophy before. How did they get this far? ESPN looks back at the conference semis.",
-      "link": "https://www.espn.com/soccer/story/_/id/50714379/mls-conference-semifinals-final-four-mls-cup",
-      "image": "",
-      "source": "ESPN",
-      "time": 1796682895.0
-    },
-    {
-      "title": "Penalties, retakes, red cards and VAR drama as Rangers go top at Hibs",
-      "summary": "Rangers returned to the top of the Scottish Premiership after a chaotic encounter with Hibernian, with Ryan Naderi scoring twice from the penalty spot in a 2-1 ...",
-      "link": "https://www.skysports.com/football/hibernian-vs-rangers/report/558432",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-gers-ryan-naderi_7427374.jpg?20261207204129",
-      "source": "Sky Sports",
-      "time": 1796680200.0
-    },
-    {
-      "title": "Papers: Maresca has no Man City exit clause in event of sanctions",
-      "summary": "The top stories and transfer rumours from Tuesday's newspapers...",
-      "link": "https://www.skysports.com/football/news/11095/13621340/man-city-charges-enzo-maresca-has-no-exit-clause-in-event-of-sanctions-paper-talk",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
-      "source": "Sky Sports",
-      "time": 1796679900.0
-    },
-    {
-      "title": "The most chaotic penalty (and red card) EVER?!",
-      "summary": "Ryan Naderi scored for Rangers vs Hibs in a chaotic sequence where a controversial penalty was given, the spot-kick was retaken and the goalkeeper was sent off ...",
-      "link": "https://www.skysports.com/watch/video/13621349/hibernian-vs-rangers-carnage-rangers-gifted-double-shot-at-penalty-while-sallingers-red-is-rescinded",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-rangers_7427440.jpg?20261207220752",
-      "source": "Sky Sports",
-      "time": 1796679840.0
-    },
-    {
-      "title": "Barrow and Exeter get chance to slay Premier League giants in FA Cup third-round draw",
-      "summary": "Non-league side face Coventry, Manchester City visit DevonPochettino returns to Chelsea as they draw UnitedThe FA Cup third-round draw has served up a number of...",
-      "link": "https://www.theguardian.com/football/2026/dec/07/fa-cup-third-round-draw-barrow-coventry-exeter-manchester-city-united-chelsea",
+      "title": "Manchester United fan group rules out Carrington protest before Leipzig game",
+      "summary": "Pochettino says preparations will not changeUnited face RB Leipzig in the Champions LeagueThe organisers of the protest at Manchester United’s training ground i...",
+      "link": "https://www.theguardian.com/football/2026/dec/08/manchester-united-fan-group-rules-out-carrington-protest-before-leipzig-game",
       "image": "",
       "source": "The Guardian",
-      "time": 1796679002.0
+      "time": 1796743719.0
+    },
+    {
+      "title": "Man Utd latest: Yoro's injury timeline revealed",
+      "summary": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
+      "source": "Sky Sports",
+      "time": 1796741460.0
+    },
+    {
+      "title": "Sam Kerr’s stats are consistent, so why does it feel like her star power is fading?",
+      "summary": "Injury, a court case and a move to the US have all impacted the striker’s visibility but she remains a key component of the Matildas set-upA few minutes before ...",
+      "link": "https://www.theguardian.com/football/blog/2026/dec/08/sam-kerrs-stats-are-consistent-so-why-does-it-feel-like-her-star-power-is-fading",
+      "image": "",
+      "source": "The Guardian",
+      "time": 1796738441.0
+    },
+    {
+      "title": "Liverpool latest: Alisson reiterates desire to extend contract",
+      "summary": "",
+      "link": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
+      "source": "Sky Sports",
+      "time": 1796738400.0
     }
   ],
   "creators": []
