@@ -1,136 +1,176 @@
 {
-  "updated": "2026-12-09 16:39 UTC",
+  "updated": "2026-12-10 06:53 UTC",
   "latest": [
     {
-      "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
-      "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a...",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg",
-      "source": "BBC Sport",
-      "time": 1796832201.0
+      "title": "Wirtz shines, but Liverpool's attacking dysfunction remains a concern",
+      "summary": "Despite Florian Wirtz's good form, Liverpool's wastefulness in attack and poor game management are cause for concern ahead of a pivotal run of matches.",
+      "link": "https://www.espn.com/soccer/story/_/id/50735872/liverpools-inconsistent-attack-struggles-continue",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796873769.0
     },
     {
-      "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-      "summary": "Sign up now! Sign up now! Sign up now? Sign up now!When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croque...",
-      "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+      "title": "Gulf in class plain to see as Kylian Mbappé rips Arsenal apart",
+      "summary": "Arsenal's lack of attacking stardust was ruthlessly exposed on Wednesday, with Kylian Mbappé silencing the home crowd in devastating, world-class fashion.",
+      "link": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796873769.0
+    },
+    {
+      "title": "Mbappé double topples Arsenal as records from Ronaldo, Messi fall",
+      "summary": "Kylian Mbappé extended his Champions League scoring streak to eight straight games by giving Real Madrid the lead after just 88 seconds against Arsenal on Wedne...",
+      "link": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "'Impossible to imagine': Arteta rues Arsenal's nightmare start in loss to Madrid",
+      "summary": "Arsenal manager Mikel Arteta criticized the players' lack of discipline in their historically poor start against Real Madrid.",
+      "link": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "Mourinho: 'Perfection' impossible, but Madrid on track atop UCL",
+      "summary": "José Mourinho defended his work at Real Madrid after his team beat Arsenal 4-2 to make it six wins out of six in the Champions League -- topping the table, and ...",
+      "link": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "Tsimikas rues 'same mistake' as Liverpool blow lead: 'We need to train harder'",
+      "summary": "Liverpool defender Kostas Tsimikas has blamed his team for making the \"same mistake\" in their 2-1 defeat to Porto and says the Reds must work harder if they wan...",
+      "link": "https://www.espn.com/soccer/story/_/id/50735817/kostas-tsimikas-liverpool-porto",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "🤯 Lionel Messi has his own Barbie",
+      "summary": "You've watched Lionel Messi for years, but now you can bring him home with you in a brand-new way: as a Barbie doll.",
+      "link": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "How to reach the Champions League knockouts: Arsenal, Bayern have work to do",
+      "summary": "With just two matchweeks of the league phase left, the Champions League knockout rounds are starting to take shape. Here's what every team needs to qualify.",
+      "link": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796864776.0
+    },
+    {
+      "title": "Champions League talking points: Is Bayern Munich's season falling apart?",
+      "summary": "Gab Marcotti, Sam Tighe, Beth Lindop and James Olley run the rule over Bayern's shock loss to Slavia Prague, plus all the other moments that mattered from Match...",
+      "link": "https://www.espn.com/soccer/story/_/id/50732988/champions-league-talking-points-bayern-munich-kylian-mbappe",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796864776.0
+    },
+    {
+      "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+      "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wr...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf59/live/0490cd20-f422-11f1-aaf7-6bec4169eade.jpg",
+      "source": "BBC Sport",
+      "time": 1796861967.0
+    },
+    {
+      "title": "How Liverpool's comeback kings were dethroned",
+      "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
+      "source": "BBC Sport",
+      "time": 1796861894.0
+    },
+    {
+      "title": "Cartoon defending aside, the real headache for Arteta is in attack and needs painkillers | Barney Ronay",
+      "summary": "Talk will be about the abrupt disappearance of Arsenal’s defensive solidity and six games without a win. But teams are complex thingsThere was once a dream that...",
+      "link": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
       "image": "",
       "source": "The Guardian",
-      "time": 1796829320.0
+      "time": 1796861018.0
     },
     {
-      "title": "Why Man City scandal has been met by wall of silence in Abu Dhabi",
-      "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
-      "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg",
+      "title": "What went wrong for Liverpool late on against Porto?",
+      "summary": "Champions League analysts Stephen Warnock, Nedum Onuoha and Rory Smith look at what went wrong for Liverpool after they conceded two late goals to lose at home ...",
+      "link": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18dc/live/17bb8dc0-f429-11f1-a177-cdd300155b36.jpg",
       "source": "BBC Sport",
-      "time": 1796827450.0
+      "time": 1796859720.0
     },
     {
-      "title": "Widow of Jota pays tribute at Anfield",
-      "summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother André Silva.",
-      "link": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a39/live/81c50ca0-f3de-11f1-b3ea-7d6e4c523b25.jpg",
-      "source": "BBC Sport",
-      "time": 1796826892.0
-    },
-    {
-      "title": "Spanish Supreme Court upholds Alves' rape acquittal",
-      "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1375/live/ca4f7dd0-0bc7-11f0-9028-6b47f4f81c48.jpg",
-      "source": "BBC Sport",
-      "time": 1796826067.0
-    },
-    {
-      "title": "PSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly video",
-      "summary": "Max Rushden is joined by Barry Glendenning, Nicky Bandini and John Brewin for a Champions League roundup that sees Manchester City lose 2-1 away to Barcelona an...",
-      "link": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+      "title": "Championship roundup: Derby breeze past slumping Bristol City, Saints denied at the last",
+      "summary": "Derby beat Bristol City 3-0; Southampton 1-1 BurnleyPortsmouth beat Preston 1-0; Lincoln stun Stoke 2-0Oscar Fraulo’s first goal of the season put Derby County ...",
+      "link": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
       "image": "",
       "source": "The Guardian",
-      "time": 1796825686.0
+      "time": 1796859127.0
     },
     {
-      "title": "Concern or defiance? Man City fans' verdict on the club they love",
-      "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg",
+      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+      "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
       "source": "BBC Sport",
-      "time": 1796823371.0
+      "time": 1796858693.0
     },
     {
-      "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
-      "summary": "Former Spurs and Manchester United midfielder retires‘It’s my own decision. No doctor has told me to stop’Christian Eriksen, the former Tottenham and Manchester...",
-      "link": "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796819932.0
-    },
-    {
-      "title": "Eriksen retires months after second collapse on pitch",
-      "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
+      "title": "Should Konsa be benched? And will Arsenal finish in the top eight?",
+      "summary": "Time for Saliba? And will Arsenal finish in the Top 8 after losing 4-2 v Real Madrid?",
+      "link": "https://www.bbc.co.uk/sounds/play/p0psdt8v?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
       "source": "BBC Sport",
-      "time": 1796819478.0
-    },
-    {
-      "title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
-      "summary": "Manchester United defender says ‘you can’t expect miracles’‘You can feel and see some things that we are improving’Matthijs de Ligt has praised Mauricio Pochett...",
-      "link": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796817638.0
-    },
-    {
-      "title": "‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup",
-      "summary": "Former players reflect on the 40th anniversary of a strange and anarchic mid-season meeting in the Middle EastIt was deemed worthy of the Liverpool Echo’s front...",
-      "link": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796817638.0
-    },
-    {
-      "title": "Wycombe condemn 'misogynistic abuse' of referee",
-      "summary": "Wycombe Wanderers say they are \"disappointed\" to have to report an incident of \"misogynistic abuse\" of a match official.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c64gn4xpzy8wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64ee/live/cd99ee80-f3ba-11f1-99a1-253766e7ad8b.jpg",
-      "source": "BBC Sport",
-      "time": 1796815354.0
-    },
-    {
-      "title": "Clement's absence 'a cloud' over Norwich - McLean",
-      "summary": "Norwich City captain says boss Philippe Clement's absence on medical grounds is a \"cloud hanging over everybody\" at the club.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr1ew2q0l65qo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07ea/live/444dc900-f3b3-11f1-99b6-a35a62fa4264.jpg",
-      "source": "BBC Sport",
-      "time": 1796814396.0
-    },
-    {
-      "title": "Panel unanimously rules Man City wrongly denied penalty after Gyokeres handball",
-      "summary": "Manchester City should have been awarded an injury-time penalty against Arsenal for Viktor Gyokeres' handball, a panel has unanimously ruled.",
-      "link": "https://www.skysports.com/football/news/11095/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420439.jpg?20261130112157",
-      "source": "Sky Sports",
-      "time": 1796812200.0
-    },
-    {
-      "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
-      "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d109/live/94eefd30-f3d5-11f1-a177-cdd300155b36.jpg",
-      "source": "BBC Sport",
-      "time": 1796811881.0
-    },
-    {
-      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
-      "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64a5/live/8b602f10-f3b6-11f1-a20d-45780e565f8f.jpg",
-      "source": "BBC Sport",
-      "time": 1796811774.0
+      "time": 1796858520.0
     }
   ],
   "international": [
+    {
+      "title": "Fifa will order countries to pass on at least 30% of Women’s World Cup prize fund to players",
+      "summary": "Agreement in principle reached over £56m pot for playersFifa commits to reinvest profits into the women’s gameFifa will mandate national associations competing ...",
+      "link": "https://www.theguardian.com/football/2026/dec/09/fifa-will-order-countries-to-pass-on-at-least-30-of-womens-world-cup-prize-fund-to-players",
+      "image": "",
+      "source": "The Guardian",
+      "time": 1796835880.0
+    },
+    {
+      "title": "One in five women unpaid at recent international tournaments",
+      "summary": "One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the gl...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eafa/live/2bd16290-f3ec-11f1-8b6e-afff613566be.jpg",
+      "source": "BBC Sport",
+      "time": 1796835710.0
+    },
+    {
+      "title": "Ranking every Women's World Cup mascot: From Brazil 2027's Zanara to USA '99's Nutmeg",
+      "summary": "As Zanara is revealed as the face of Brazil 2027, here's our ranking of every mascot ever used for a Women's World Cup, from worst to first.",
+      "link": "https://www.espn.com/soccer/story/_/id/50712634/ranking-womens-world-cup-mascots-2027",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796832546.0
+    },
+    {
+      "title": "Women's World Cup draw: How it works, why U.S. could face Spain in semifinals",
+      "summary": "Here's everything you need to know about Friday's draw, from seedings to what U.S. fans should be watching for.",
+      "link": "https://www.espn.com/soccer/story/_/id/50685291/2027-women-world-cup-draw-uswnt-procedure",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796830416.0
+    },
+    {
+      "title": "2027 Women's World Cup Power Rankings: USWNT doesn't have favorites tag",
+      "summary": "The 2027 Women's World Cup is a little over six months away. Ahead of Friday's draw, who are the contenders and who are the pretenders?",
+      "link": "https://www.espn.com/soccer/story/_/id/50722859/2027-women-world-cup-draw-power-rankings-uswnt",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796828939.0
+    },
     {
       "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
       "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
@@ -170,152 +210,136 @@
       "image": "",
       "source": "The Guardian",
       "time": 1796634031.0
-    },
-    {
-      "title": "What does missing World Cup mean for women's football in Scotland?",
-      "summary": "Amy Canavan explores the ramifications as a campaign full of promise ends in familiar frustration, with Scotland missing out on a place at the Women's World Cup...",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8n506dnegd6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec80/live/ba2f6330-f0e9-11f1-9615-5dbe8274acae.jpg",
-      "source": "BBC Sport",
-      "time": 1796556692.0
-    },
-    {
-      "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
-      "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against ...",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg",
-      "source": "BBC Sport",
-      "time": 1796544962.0
     }
   ],
   "club": [
     {
-      "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
-      "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a...",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg",
-      "source": "BBC Sport",
-      "time": 1796832201.0
+      "title": "Wirtz shines, but Liverpool's attacking dysfunction remains a concern",
+      "summary": "Despite Florian Wirtz's good form, Liverpool's wastefulness in attack and poor game management are cause for concern ahead of a pivotal run of matches.",
+      "link": "https://www.espn.com/soccer/story/_/id/50735872/liverpools-inconsistent-attack-struggles-continue",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796873769.0
     },
     {
-      "title": "Football Daily | A hellish night for Bayern Lite as Slavia Prague come to town",
-      "summary": "Sign up now! Sign up now! Sign up now? Sign up now!When Hiroki Ito ran on to an Aleksandar Pavlovic through ball and prodded it between the legs of human croque...",
-      "link": "https://www.theguardian.com/football/2026/dec/09/bayern-munich-slavia-prague-football-daily-newsletter",
+      "title": "Gulf in class plain to see as Kylian Mbappé rips Arsenal apart",
+      "summary": "Arsenal's lack of attacking stardust was ruthlessly exposed on Wednesday, with Kylian Mbappé silencing the home crowd in devastating, world-class fashion.",
+      "link": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796873769.0
+    },
+    {
+      "title": "Mbappé double topples Arsenal as records from Ronaldo, Messi fall",
+      "summary": "Kylian Mbappé extended his Champions League scoring streak to eight straight games by giving Real Madrid the lead after just 88 seconds against Arsenal on Wedne...",
+      "link": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "'Impossible to imagine': Arteta rues Arsenal's nightmare start in loss to Madrid",
+      "summary": "Arsenal manager Mikel Arteta criticized the players' lack of discipline in their historically poor start against Real Madrid.",
+      "link": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "Mourinho: 'Perfection' impossible, but Madrid on track atop UCL",
+      "summary": "José Mourinho defended his work at Real Madrid after his team beat Arsenal 4-2 to make it six wins out of six in the Champions League -- topping the table, and ...",
+      "link": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "Tsimikas rues 'same mistake' as Liverpool blow lead: 'We need to train harder'",
+      "summary": "Liverpool defender Kostas Tsimikas has blamed his team for making the \"same mistake\" in their 2-1 defeat to Porto and says the Reds must work harder if they wan...",
+      "link": "https://www.espn.com/soccer/story/_/id/50735817/kostas-tsimikas-liverpool-porto",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "🤯 Lionel Messi has his own Barbie",
+      "summary": "You've watched Lionel Messi for years, but now you can bring him home with you in a brand-new way: as a Barbie doll.",
+      "link": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796868796.0
+    },
+    {
+      "title": "How to reach the Champions League knockouts: Arsenal, Bayern have work to do",
+      "summary": "With just two matchweeks of the league phase left, the Champions League knockout rounds are starting to take shape. Here's what every team needs to qualify.",
+      "link": "https://www.espn.com/soccer/story/_/id/50722930/2026-27-champions-league-knockout-rounds-qualifying-teams",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796864776.0
+    },
+    {
+      "title": "Champions League talking points: Is Bayern Munich's season falling apart?",
+      "summary": "Gab Marcotti, Sam Tighe, Beth Lindop and James Olley run the rule over Bayern's shock loss to Slavia Prague, plus all the other moments that mattered from Match...",
+      "link": "https://www.espn.com/soccer/story/_/id/50732988/champions-league-talking-points-bayern-munich-kylian-mbappe",
+      "image": "",
+      "source": "ESPN",
+      "time": 1796864776.0
+    },
+    {
+      "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+      "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wr...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf59/live/0490cd20-f422-11f1-aaf7-6bec4169eade.jpg",
+      "source": "BBC Sport",
+      "time": 1796861967.0
+    },
+    {
+      "title": "How Liverpool's comeback kings were dethroned",
+      "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
+      "source": "BBC Sport",
+      "time": 1796861894.0
+    },
+    {
+      "title": "Cartoon defending aside, the real headache for Arteta is in attack and needs painkillers | Barney Ronay",
+      "summary": "Talk will be about the abrupt disappearance of Arsenal’s defensive solidity and six games without a win. But teams are complex thingsThere was once a dream that...",
+      "link": "https://www.theguardian.com/football/2026/dec/10/arsenal-real-madrid-champions-league-mikel-arteta-kylian-mbappe-jude-bellingham",
       "image": "",
       "source": "The Guardian",
-      "time": 1796829320.0
+      "time": 1796861018.0
     },
     {
-      "title": "Why Man City scandal has been met by wall of silence in Abu Dhabi",
-      "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
-      "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5e1/live/bb3cb970-f3e7-11f1-bdba-ebb1423ae681.jpg",
+      "title": "What went wrong for Liverpool late on against Porto?",
+      "summary": "Champions League analysts Stephen Warnock, Nedum Onuoha and Rory Smith look at what went wrong for Liverpool after they conceded two late goals to lose at home ...",
+      "link": "https://www.bbc.co.uk/sport/videos/cwz0k20kkmzzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18dc/live/17bb8dc0-f429-11f1-a177-cdd300155b36.jpg",
       "source": "BBC Sport",
-      "time": 1796827450.0
+      "time": 1796859720.0
     },
     {
-      "title": "Widow of Jota pays tribute at Anfield",
-      "summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother André Silva.",
-      "link": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a39/live/81c50ca0-f3de-11f1-b3ea-7d6e4c523b25.jpg",
-      "source": "BBC Sport",
-      "time": 1796826892.0
-    },
-    {
-      "title": "Spanish Supreme Court upholds Alves' rape acquittal",
-      "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1375/live/ca4f7dd0-0bc7-11f0-9028-6b47f4f81c48.jpg",
-      "source": "BBC Sport",
-      "time": 1796826067.0
-    },
-    {
-      "title": "PSG the late villains, Barça best City and Man Utd hold off Leipzig | Football Weekly video",
-      "summary": "Max Rushden is joined by Barry Glendenning, Nicky Bandini and John Brewin for a Champions League roundup that sees Manchester City lose 2-1 away to Barcelona an...",
-      "link": "https://www.theguardian.com/football/video/2026/dec/09/psg-the-late-villains-barca-best-city-and-man-utd-hold-off-leipzig-football-weekly-video",
+      "title": "Championship roundup: Derby breeze past slumping Bristol City, Saints denied at the last",
+      "summary": "Derby beat Bristol City 3-0; Southampton 1-1 BurnleyPortsmouth beat Preston 1-0; Lincoln stun Stoke 2-0Oscar Fraulo’s first goal of the season put Derby County ...",
+      "link": "https://www.theguardian.com/football/2026/dec/09/championship-roundup-derby-bristol-city-southampton-burnley",
       "image": "",
       "source": "The Guardian",
-      "time": 1796825686.0
+      "time": 1796859127.0
     },
     {
-      "title": "Concern or defiance? Man City fans' verdict on the club they love",
-      "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg",
+      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+      "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in...",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
       "source": "BBC Sport",
-      "time": 1796823371.0
+      "time": 1796858693.0
     },
     {
-      "title": "Christian Eriksen announces retirement from football: ‘Now is the right time to stop’",
-      "summary": "Former Spurs and Manchester United midfielder retires‘It’s my own decision. No doctor has told me to stop’Christian Eriksen, the former Tottenham and Manchester...",
-      "link": "https://www.theguardian.com/football/2026/dec/09/christian-eriksen-announces-retirement-from-football",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796819932.0
-    },
-    {
-      "title": "Eriksen retires months after second collapse on pitch",
-      "summary": "Former Tottenham, Brentford and Manchester United midfielder Christian Eriksen retires from professional football at the age of 34.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck79244559y1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ce5/live/d5158a80-f3cd-11f1-b3ea-7d6e4c523b25.jpg",
+      "title": "Should Konsa be benched? And will Arsenal finish in the top eight?",
+      "summary": "Time for Saliba? And will Arsenal finish in the Top 8 after losing 4-2 v Real Madrid?",
+      "link": "https://www.bbc.co.uk/sounds/play/p0psdt8v?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
       "source": "BBC Sport",
-      "time": 1796819478.0
-    },
-    {
-      "title": "De Ligt praises Pochettino impact but admits new manager is ‘not a magician’",
-      "summary": "Manchester United defender says ‘you can’t expect miracles’‘You can feel and see some things that we are improving’Matthijs de Ligt has praised Mauricio Pochett...",
-      "link": "https://www.theguardian.com/football/2026/dec/09/matthijs-de-ligt-mauricio-pochettino-pochettino-manchester-united",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796817638.0
-    },
-    {
-      "title": "‘We could get drunk on the plane’: forty years on from Liverpool v Celtic in the Dubai Super Cup",
-      "summary": "Former players reflect on the 40th anniversary of a strange and anarchic mid-season meeting in the Middle EastIt was deemed worthy of the Liverpool Echo’s front...",
-      "link": "https://www.theguardian.com/football/2026/dec/09/liverpool-celtic-dubai-super-cup-1986",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1796817638.0
-    },
-    {
-      "title": "Wycombe condemn 'misogynistic abuse' of referee",
-      "summary": "Wycombe Wanderers say they are \"disappointed\" to have to report an incident of \"misogynistic abuse\" of a match official.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c64gn4xpzy8wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64ee/live/cd99ee80-f3ba-11f1-99a1-253766e7ad8b.jpg",
-      "source": "BBC Sport",
-      "time": 1796815354.0
-    },
-    {
-      "title": "Clement's absence 'a cloud' over Norwich - McLean",
-      "summary": "Norwich City captain says boss Philippe Clement's absence on medical grounds is a \"cloud hanging over everybody\" at the club.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr1ew2q0l65qo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07ea/live/444dc900-f3b3-11f1-99b6-a35a62fa4264.jpg",
-      "source": "BBC Sport",
-      "time": 1796814396.0
-    },
-    {
-      "title": "Panel unanimously rules Man City wrongly denied penalty after Gyokeres handball",
-      "summary": "Manchester City should have been awarded an injury-time penalty against Arsenal for Viktor Gyokeres' handball, a panel has unanimously ruled.",
-      "link": "https://www.skysports.com/football/news/11095/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420439.jpg?20261130112157",
-      "source": "Sky Sports",
-      "time": 1796812200.0
-    },
-    {
-      "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
-      "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64a5/live/8b602f10-f3b6-11f1-a20d-45780e565f8f.jpg",
-      "source": "BBC Sport",
-      "time": 1796811774.0
-    },
-    {
-      "title": "Man City's attacking drop-off proving costly",
-      "summary": "Man City may be joint top scorers in the Premier League, but a lack of cutting edge has proved a problem, having won just two of their last 11 in all competitio...",
-      "link": "https://www.skysports.com/football/news/11095/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-erling-haaland-man-city_7428269.jpg?20261208215522",
-      "source": "Sky Sports",
-      "time": 1796808780.0
+      "time": 1796858520.0
     }
   ],
   "creators": []
