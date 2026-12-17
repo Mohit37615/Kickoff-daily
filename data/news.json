@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-17 00:56 UTC",
+  "updated": "2026-12-17 07:16 UTC",
   "latest": [
+    {
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3afe/live/84b50c00-f891-11f1-8c6e-a14b8e065084.jpg",
+      "source": "BBC Sport",
+      "time": 1797491609.0
+    },
+    {
+      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "link": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64b9/live/ded479b0-f868-11f1-9530-a1ac7bb3bb16.jpg",
+      "source": "BBC Sport",
+      "time": 1797488651.0
+    },
     {
       "title": "Why Arsenal & Man City enter play-offs without fear",
       "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progr...",
@@ -112,22 +128,6 @@
       "image": "https://e2.365dm.com/26/11/1920x1080/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227",
       "source": "Sky Sports",
       "time": 1797458220.0
-    },
-    {
-      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "summary": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the f...",
-      "link": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1797457306.0
-    },
-    {
-      "title": "Ronaldo reaches 990 career goals in Al Nassr win – or is it 991?",
-      "summary": "Cristiano Ronaldo is edging closer and closer to hitting the incredible 1,000-goal milestone - but there's now uncertainty over how many he has scored.",
-      "link": "https://www.skysports.com/football/news/11095/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg?20261216195014",
-      "source": "Sky Sports",
-      "time": 1797454800.0
     }
   ],
   "international": [
@@ -166,6 +166,22 @@
   ],
   "club": [
     {
+      "title": "Can Palmer salvage his season with Chelsea?",
+      "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3afe/live/84b50c00-f891-11f1-8c6e-a14b8e065084.jpg",
+      "source": "BBC Sport",
+      "time": 1797491609.0
+    },
+    {
+      "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "link": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64b9/live/ded479b0-f868-11f1-9530-a1ac7bb3bb16.jpg",
+      "source": "BBC Sport",
+      "time": 1797488651.0
+    },
+    {
       "title": "Why Arsenal & Man City enter play-offs without fear",
       "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progr...",
       "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
@@ -276,22 +292,6 @@
       "image": "https://e2.365dm.com/26/11/1920x1080/skysports-victor-munoz-liverpool_7413807.jpg?20261122182227",
       "source": "Sky Sports",
       "time": 1797458220.0
-    },
-    {
-      "title": "Crystal Palace’s Quinten Timber fells Sunderland to book Carabao Cup semi-final",
-      "summary": "This was billed as the game that neither side really wanted to win. Crystal Palace’s reward for doing so is a place in the last four of the League Cup for the f...",
-      "link": "https://www.theguardian.com/football/2026/dec/16/crystal-palace-sunderland-carabao-cup-quarter-final-match-report",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1797457306.0
-    },
-    {
-      "title": "Ronaldo reaches 990 career goals in Al Nassr win – or is it 991?",
-      "summary": "Cristiano Ronaldo is edging closer and closer to hitting the incredible 1,000-goal milestone - but there's now uncertainty over how many he has scored.",
-      "link": "https://www.skysports.com/football/news/11095/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg?20261216195014",
-      "source": "Sky Sports",
-      "time": 1797454800.0
     }
   ],
   "creators": []
