@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-23 00:28 UTC",
+  "updated": "2026-12-23 07:13 UTC",
   "latest": [
+    {
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
+      "source": "BBC Sport",
+      "time": 1798009044.0
+    },
     {
       "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
       "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
@@ -120,14 +128,6 @@
       "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-badges_7380864.jpg?20261019161220",
       "source": "Sky Sports",
       "time": 1797956100.0
-    },
-    {
-      "title": "Man Utd consider Toney move as January striker search intensifies",
-      "summary": "Manchester United are considering a January move for England striker Ivan Toney as they look to strengthen their attacking options.",
-      "link": "https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
-      "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ivan-toney-al-ahli_7439993.jpg?20261222155134",
-      "source": "Sky Sports",
-      "time": 1797955200.0
     }
   ],
   "international": [
@@ -166,6 +166,14 @@
   ],
   "club": [
     {
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
+      "source": "BBC Sport",
+      "time": 1798009044.0
+    },
+    {
       "title": "Papers: Espanyol striker Fernandez a leading target for Man Utd in January",
       "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
       "link": "https://www.skysports.com/football/news/11095/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk",
@@ -284,14 +292,6 @@
       "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ivan-toney-al-ahli_7439993.jpg?20261222155134",
       "source": "Sky Sports",
       "time": 1797955200.0
-    },
-    {
-      "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
-      "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicideA court in Argentina has convicted six members of Diego M...",
-      "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1797955073.0
     }
   ],
   "creators": []
