@@ -1,6 +1,70 @@
 {
-  "updated": "2027-01-01 00:31 UTC",
+  "updated": "2027-01-01 08:15 UTC",
   "latest": [
+    {
+      "title": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+      "summary": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
+      "link": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772365.0
+    },
+    {
+      "title": "Real Madrid and Man United agree deal for JJ Gabriel",
+      "summary": "Real Madrid and Manchester United have agreed a deal for JJ Gabriel, both clubs have confirmed.",
+      "link": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
+      "summary": "Erling Haaland has revealed that he met David Beckham and presented him with a Manchester City shirt -- but that it wasn't welcomed by the Manchester United leg...",
+      "link": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Madrid say Endrick set for surgery after breaking foot in training",
+      "summary": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will requir...",
+      "link": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
+      "link": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "United wrongly given penalty at Arsenal after 'exaggerated fall,' panel rules",
+      "summary": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled.",
+      "link": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Arsenal wonderkid Dowman celebrates 17th birthday with first pro deal",
+      "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Arsenal, the club have confirmed.",
+      "link": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Sources: Real Madrid's Courtois out 3 weeks with ankle injury",
+      "summary": "Real Madrid's Thibaut Courtois sprained his ankle in training on Thursday and sources said he will miss at least three weeks.",
+      "link": "https://www.espn.com/soccer/story/_/id/50928365/thibaut-courtois-leaves-real-madrid-training-ankle",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
     {
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exitLatest table | Top scorers | Follow us on ...",
@@ -16,6 +80,14 @@
       "image": "",
       "source": "The Guardian",
       "time": 1798761605.0
+    },
+    {
+      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectati...",
+      "link": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798758050.0
     },
     {
       "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
@@ -56,81 +128,25 @@
       "image": "",
       "source": "The Guardian",
       "time": 1798740002.0
-    },
-    {
-      "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-      "summary": "Forward cut ties with United in SeptemberMadrid confirm 16-year-old joining their academyManchester United have agreed a compensation fee for JJ Gabriel with Re...",
-      "link": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1798738990.0
-    },
-    {
-      "title": "Transfer Centre LIVE! English window opens on New Year's Day",
-      "summary": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "https://e2.365dm.com/26/09/1920x1080/skysports-transfer-centre-transfers_7337273.jpg?20260901100536",
-      "source": "Sky Sports",
-      "time": 1798736400.0
-    },
-    {
-      "title": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
-      "summary": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
-      "source": "Sky Sports",
-      "time": 1798736220.0
-    },
-    {
-      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-      "source": "BBC Sport",
-      "time": 1798734482.0
-    },
-    {
-      "title": "Turki Alalshikh dismisses ‘fake’ confirmation of Derby takeover",
-      "summary": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alalshikh-turki-alalshikh_7445196.jpg?20261231162140",
-      "source": "Sky Sports",
-      "time": 1798734060.0
-    },
-    {
-      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-      "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
-      "link": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg?20261104095651",
-      "source": "Sky Sports",
-      "time": 1798733640.0
-    },
-    {
-      "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
-      "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 lossUnai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Ass...",
-      "link": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1798732800.0
-    },
-    {
-      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-      "summary": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in YorkshireIs Dominic Calvert-Lewin the best free...",
-      "link": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1798725964.0
-    },
-    {
-      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots onIt’s New Year’s Eve – defin...",
-      "link": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1798724339.0
     }
   ],
   "international": [
+    {
+      "title": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+      "summary": "A World Cup on home soil, a coaching change, and the arrival of a new generational talent: The USMNT had a lot to look back on in 2026.",
+      "link": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772365.0
+    },
+    {
+      "title": "Ranked: All 35 national teams that can win the 2027 Women's World Cup",
+      "summary": "There are 35 national teams that can still win the 2027 Women's World Cup. We rank them all!",
+      "link": "https://www.espn.com/soccer/story/_/id/50870360/2027-world-cup-teams-ranked-35-womens-national-teams-win",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798635793.0
+    },
     {
       "title": "‘It still shocks me to think about’: Kathryn Nesbitt on making World Cup history with all-female referee crew",
       "summary": "The chemist turned soccer official had an eventful year, headlined by her work at the men’s World Cup in North America. Now on a break as she expects her first ...",
@@ -190,6 +206,62 @@
   ],
   "club": [
     {
+      "title": "Real Madrid and Man United agree deal for JJ Gabriel",
+      "summary": "Real Madrid and Manchester United have agreed a deal for JJ Gabriel, both clubs have confirmed.",
+      "link": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Haaland: I gave Beckham a Man City shirt, 'he wasn't too happy'",
+      "summary": "Erling Haaland has revealed that he met David Beckham and presented him with a Manchester City shirt -- but that it wasn't welcomed by the Manchester United leg...",
+      "link": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Madrid say Endrick set for surgery after breaking foot in training",
+      "summary": "Real Madrid's Brazilian forward Endrick has sustained a fracture in his left foot -- an injury suffered during Wednesday's training session -- which will requir...",
+      "link": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Pochettino: Man United still need signings despite easing relegation fears",
+      "summary": "Mauricio Pochettino said Manchester United still need signings in the January transfer window despite ending the year with back-to-back wins.",
+      "link": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "United wrongly given penalty at Arsenal after 'exaggerated fall,' panel rules",
+      "summary": "Manchester United should not have been awarded a penalty in their defeat at Arsenal, the Premier League Key Match Incidents (KMI) Panel has unanimously ruled.",
+      "link": "https://www.espn.com/soccer/story/_/id/50928275/man-united-harry-maguire-arsenal-penalty",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Arsenal wonderkid Dowman celebrates 17th birthday with first pro deal",
+      "summary": "Max Dowman celebrated his 17th birthday on Thursday by signing his first professional contract with Arsenal, the club have confirmed.",
+      "link": "https://www.espn.com/soccer/story/_/id/50928361/arsenal-max-dowman-contract",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
+      "title": "Sources: Real Madrid's Courtois out 3 weeks with ankle injury",
+      "summary": "Real Madrid's Thibaut Courtois sprained his ankle in training on Thursday and sources said he will miss at least three weeks.",
+      "link": "https://www.espn.com/soccer/story/_/id/50928365/thibaut-courtois-leaves-real-madrid-training-ankle",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798772357.0
+    },
+    {
       "title": "Premier League: 10 things to look out for this weekend",
       "summary": "Gross is still the key man for Brighton, Arsenal eye a rare clean sheet and Arbeloa could be pushed closer to the exitLatest table | Top scorers | Follow us on ...",
       "link": "https://www.theguardian.com/football/2027/jan/01/premier-league-10-things-to-look-out-for-this-weekend",
@@ -204,6 +276,14 @@
       "image": "",
       "source": "The Guardian",
       "time": 1798761605.0
+    },
+    {
+      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "summary": "With Man United in a relegation scrap, it really has been a Premier League season like no other. So who's thriving, who's flopping and who's rewriting expectati...",
+      "link": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "image": "",
+      "source": "ESPN",
+      "time": 1798758050.0
     },
     {
       "title": "Fleetwood Town terminate Harrison Neal’s contract over ‘non-football incident’",
@@ -252,70 +332,6 @@
       "image": "",
       "source": "The Guardian",
       "time": 1798738990.0
-    },
-    {
-      "title": "Transfer Centre LIVE! English window opens on New Year's Day",
-      "summary": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "https://e2.365dm.com/26/09/1920x1080/skysports-transfer-centre-transfers_7337273.jpg?20260901100536",
-      "source": "Sky Sports",
-      "time": 1798736400.0
-    },
-    {
-      "title": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
-      "summary": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e2.365dm.com/26/08/1920x1080/skysports-aston-villa-news_7331919.jpg?20260826153826",
-      "source": "Sky Sports",
-      "time": 1798736220.0
-    },
-    {
-      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-      "source": "BBC Sport",
-      "time": 1798734482.0
-    },
-    {
-      "title": "Turki Alalshikh dismisses ‘fake’ confirmation of Derby takeover",
-      "summary": "",
-      "link": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alalshikh-turki-alalshikh_7445196.jpg?20261231162140",
-      "source": "Sky Sports",
-      "time": 1798734060.0
-    },
-    {
-      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-      "summary": "Real Madrid have agreed a deal with Manchester United to sign 16-year-old JJ Gabriel.",
-      "link": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg?20261104095651",
-      "source": "Sky Sports",
-      "time": 1798733640.0
-    },
-    {
-      "title": "Aston Villa launch appeal against Tyrone Mings’ red card in Liverpool game",
-      "summary": "Defender sent off for foul on Alexis Mac Allister in 5-2 lossUnai Emery unhappy with perceived VAR inconsistencies Aston Villa have appealed to the Football Ass...",
-      "link": "https://www.theguardian.com/football/2026/dec/31/aston-villa-appeal-tyrone-mings-red-card-liverpool-premier-league",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1798732800.0
-    },
-    {
-      "title": "Dominic Calvert-Lewin finds his ‘flow state’ to continue Leeds renaissance",
-      "summary": "Former Everton striker is staking a claim to be the Premier League’s greatest free transfer after flourishing in YorkshireIs Dominic Calvert-Lewin the best free...",
-      "link": "https://www.theguardian.com/football/2026/dec/31/dominic-calvert-lewin-id-like-everyone-on-the-planet-to-feel-the-way-im-feeling-now",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1798725964.0
-    },
-    {
-      "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it | Max Rushden",
-      "summary": "England beat Mexico but lost to Argentina; Cambridge were promoted but Arsenal won the Premier League, and I’ve still got my boots onIt’s New Year’s Eve – defin...",
-      "link": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league",
-      "image": "",
-      "source": "The Guardian",
-      "time": 1798724339.0
     }
   ],
   "creators": []
